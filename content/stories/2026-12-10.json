@@ -1,0 +1,47 @@
+[
+  {
+    "story": "South African jurist Navi Pillay received the 2026 Nobel Peace Prize at a ceremony in Oslo and said living through apartheid had shown her that change is possible.",
+    "topic": "Culture",
+    "place": "South Africa",
+    "sources": [
+      "https://www.reuters.com/world/nobel-peace-prize-laureate-pillay-says-living-through-apartheid-taught-her-2026-12-10/",
+      "https://mg.co.za/news/south-africa/2026-12-10-navi-pillay-there-can-be-no-peace-without-justice/"
+    ]
+  },
+  {
+    "story": "President Cyril Ramaphosa marked 30 years since the signing of South Africa’s Constitution at Constitution Hill in Johannesburg and called on citizens to take part in a National Dialogue.",
+    "topic": "Politics",
+    "place": "South Africa",
+    "sources": [
+      "https://www.sanews.gov.za/south-africa/president-ramaphosa-reaffirms-constitutional-commitment-sa-marks-30-years-democracys",
+      "https://ewn.co.za/2026/12/10/sas-final-constitution-celebrated-as-the-country-s-birth-certificate"
+    ]
+  },
+  {
+    "story": "British American Tobacco ended cigarette production at its Heidelberg factory in Gauteng after 51 years, blaming the illicit trade and affecting about 230 jobs.",
+    "topic": "Business",
+    "place": "South Africa",
+    "sources": [
+      "https://www.ewn.co.za/2026/12/10/the-last-cigarette-bat-closes-heidelberg-factory-after-51-years",
+      "https://africa.businessinsider.com/local/markets/south-africas-labour-market-loses-over-200-jobs-as-illicit-cigarette-trade-forces/jz667cx"
+    ]
+  },
+  {
+    "story": "The Swiss National Bank left its key interest rate unchanged at zero percent on Thursday while monitoring early signs of broader inflation.",
+    "topic": "Business",
+    "place": "Switzerland",
+    "sources": [
+      "https://www.swissinfo.ch/eng/snb-keeps-rate-at-zero-while-stepping-up-inflation-vigilance/92518388",
+      "https://www.thestar.com.my/business/business-news/2026/12/10/snb-holds-rates-at-zero-but-signals-readiness-to-hike-to-curb-inflation"
+    ]
+  },
+  {
+    "story": "Switzerland’s parliament elected Marco Chiesa of the Swiss People’s Party to the Federal Council to succeed the retiring Guy Parmelin.",
+    "topic": "Politics",
+    "place": "Switzerland",
+    "sources": [
+      "https://www.reuters.com/world/swiss-elect-marco-chiesa-new-right-winger-federal-cabinet-2026-12-09/",
+      "https://www.swissinfo.ch/eng/swiss-abroad-community/switzerland-today/92519640"
+    ]
+  }
+]

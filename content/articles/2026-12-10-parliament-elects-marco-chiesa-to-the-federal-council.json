@@ -1,0 +1,60 @@
+{
+  "id": "2026-12-10-parliament-elects-marco-chiesa-to-the-federal-council",
+  "slug": "2026-12-10-parliament-elects-marco-chiesa-to-the-federal-council",
+  "story": "Switzerland’s parliament elected Marco Chiesa of the Swiss People’s Party to the Federal Council to succeed the retiring Guy Parmelin.",
+  "topic": "Politics",
+  "place": "Switzerland",
+  "title": "Parliament elects Marco Chiesa to the Federal Council",
+  "dek": "Lawmakers chose Marco Chiesa of Ticino to replace Guy Parmelin, giving Italian-speaking Switzerland two ministers and French-speaking Switzerland one.",
+  "tags": [
+    "switzerland",
+    "federal-council",
+    "marco-chiesa",
+    "ticino"
+  ],
+  "body": "On Wednesday, parliament elected Marco Chiesa to the Federal Council. The 52-year-old from Ticino, of the Swiss People’s Party, won 132 votes on the third ballot, above the 123 he needed. He replaces Guy Parmelin on 1 January.\n\nThe Swiss government has seven members, shared by the main parties. No one party controls it. Until Monday, Chiesa was not a candidate. The party had named Thomas Aeschi, its parliamentary leader from Zug, and Michael Graber from Valais. Media called them the “hooligan ticket” after a 2024 scuffle with police during a Ukrainian dignitary’s visit to parliament. A family-fight video ended Graber’s candidacy on Sunday. The party added Chiesa the next day.\n\nChiesa led the first ballot 82 to 79. After a Green from Geneva withdrew, he reached 114, then 132. Aeschi ended on 78. Céline Amaudruz of Geneva, not on the ticket, took 34 votes. The centre and the left preferred Chiesa. Social Democrat Cédric Wermuth called him the lesser evil, and an Aeschi win a “Trumpian moment”.\n\n## Two from Ticino, one from the west\n\nBy custom, the Swiss People’s Party, the Social Democrats and the Liberals hold two seats each, and the Centre holds one. That does not change. Language does.\n\nChiesa joins foreign minister Ignazio Cassis, also from Ticino. Italian speakers, just under 8 percent of the country, get two ministers for the first time. French speakers, a little over a fifth, keep only Elisabeth Baume-Schneider of Jura. That has not happened since 1966. Parmelin was from Vaud. The Lake Geneva region loses its place. Parliament also made Cassis president for 2027, a rotating chair rather than a prime minister.\n\n## What he changes, and what he does not\n\nChiesa led his party from 2020 to 2024. It is still the largest, with support near 30 percent. He studied in Fribourg, worked in banking and consulting, and ran a retirement home for fifteen years. Monday on the list, Wednesday in the government. He speaks Italian, French and German, and used all three in his speech, with a few lines of Romansh. He calls himself a bridge-builder, and also a “hardliner with a heart”. The tone is softer than Aeschi’s. On immigration and Europe, he still stands with his party.\n\nHe opposes the EU agreements signed in March, now in parliament. A vote is most likely in 2028, after next year’s elections. It is not yet clear if the cantons must approve the deal as well as the voters. Policy will not reverse on 1 January. Ministers disagree in private, then defend one line in public, and Chiesa has promised to do that. He still casts one vote. His ministry is undecided. The seven choose the jobs among themselves.\n\nParliament kept the usual parties and turned down the louder candidate. Ticino has a historic double. French-speaking Switzerland has one seat left. Voters still get the last word on migration and Europe.",
+  "sources": [
+    {
+      "title": "Swiss elect Marco Chiesa to federal cabinet in boost for Italian-speaking region",
+      "url": "https://www.reuters.com/world/swiss-elect-marco-chiesa-new-right-winger-federal-cabinet-2026-12-09/"
+    },
+    {
+      "title": "Marco Chiesa im dritten Wahlgang in den Bundesrat gewählt",
+      "url": "https://landesspiegel.li/2026/12/marco-chiesa-im-dritten-wahlgang-in-den-bundesrat-gewaehlt/"
+    },
+    {
+      "title": "New Federal Council member",
+      "url": "https://www.admin.ch/en/portrait-of-new-federal-councillor-marco-chiesa"
+    },
+    {
+      "title": "Bundesrat: Marco Chiesa folgt auf Guy Parmelin – die wichtigsten Fakten zur Wahl",
+      "url": "https://www.20min.ch/story/auf-einen-blick-mit-132-stimmen-gewaehlt-marco-chiesa-ist-neuer-bundesrat-103682150"
+    },
+    {
+      "title": "Swiss Parliament Elects Chiesa as Minister After Fiery Campaign",
+      "url": "https://www.swissinfo.ch/eng/swiss-parliament-elects-chiesa-as-minister-after-fiery-campaign/92511384"
+    }
+  ],
+  "publishedAt": "2026-12-10T19:07:57.328Z",
+  "models": {
+    "find": "grok-4.7",
+    "write": "grok-4.7",
+    "draw": "grok-imagine-image-2.0",
+    "history": "grok-4.7"
+  },
+  "image": {
+    "alt": "The Swiss parliament building with empty chairs and language markers.",
+    "model": "grok-imagine-image-2.0",
+    "aiGenerated": true,
+    "hero": {
+      "src": "/img/2026-12-10-parliament-elects-marco-chiesa-to-the-federal-council-1200.webp",
+      "width": 1200,
+      "height": 675
+    },
+    "thumb": {
+      "src": "/img/2026-12-10-parliament-elects-marco-chiesa-to-the-federal-council-480.webp",
+      "width": 480,
+      "height": 270
+    }
+  }
+}

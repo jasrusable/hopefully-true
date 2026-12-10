@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-10-henri-poincare",
+  "slug": "2026-12-10-henri-poincare",
+  "date": "2026-12-10",
+  "name": "Henri Poincaré",
+  "born": "1854",
+  "died": "1912",
+  "quote": "Science is built up of facts, as a house is built of stones; but an accumulation of facts is no more a science than a heap of stones is a house.",
+  "about": "Henri Poincaré was born in Nancy, France, in 1854 and died in Paris in 1912. A mathematician, theoretical physicist and philosopher of science, he is often remembered as one of the last scholars who could contribute at the highest level across nearly every branch of mathematics and mathematical physics then known.\n\nThe sentence appears in his 1902 book Science and Hypothesis, in the chapter that discusses the role of hypotheses in physics. He accepted that experiment alone can teach us something new, yet he insisted that science asks for more than a growing pile of results. The investigator must set the facts in order, choose among them, and generalise with care. Only then does the heap of stones become a house in which understanding can live and from which further predictions can be made. An isolated measurement, however exact, stays sterile unless it helps us anticipate what will follow under similar conditions.\n\nThis way of thinking showed itself in his research. While examining how three bodies move under one another’s gravity, he found that minute changes in their starting positions could produce entirely different paths over time. The finding is now recognised as an early view of chaotic motion inside systems that are still fully determined by their laws, even as he kept seeking the simpler patterns that let science proceed.\n\nHe carried out most of his work in Paris, teaching at the university, publishing hundreds of papers, and writing books that opened these questions to a wider public. His family already held a place in French intellectual and public life; a cousin, Raymond Poincaré, later became president of France. Despite a childhood bout of diphtheria that left him with awkward coordination, those who knew him remarked on a powerful memory and an ability to keep a difficult problem present until its relations grew clear.\n\nThe picture of stones and a house still speaks beyond its original setting. Reports and measurements reach us every day, from South African cities, from Swiss valleys, and from places farther off. Gathering more of them does not by itself produce understanding. Poincaré’s line points to the steadier task: to see which pieces can bear on one another, to leave aside what cannot, and to build something orderly enough to be of use.",
+  "painting": "A late-nineteenth-century French Impressionist landscape depicts a quiet river meadow outside Paris. Broken touches of colour record the play of light across a low stone house and the poplars around it, while heaps of unused building stone lie in the foreground grass. The painter has not smoothed the view into an ideal; he has held scattered observations of masonry, foliage and water in a single coherent moment. That act of assembly mirrors the quote: separate facts remain a heap until they are fitted, with care, into a structure that can stand.",
+  "source": "https://brocku.ca/MeadProject/Poincare/Poincare_1905_10.html",
+  "image": {
+    "alt": "Impressionist landscape of a stone house by a French river with piles of stones nearby.",
+    "model": "grok-imagine-image-2.0",
+    "aiGenerated": true,
+    "hero": {
+      "src": "/img/2026-12-10-henri-poincare-1200.webp",
+      "width": 1200,
+      "height": 675
+    },
+    "thumb": {
+      "src": "/img/2026-12-10-henri-poincare-480.webp",
+      "width": 480,
+      "height": 270
+    }
+  },
+  "publishedAt": "2026-12-10T19:11:10.532Z",
+  "model": "grok-4.7"
+}

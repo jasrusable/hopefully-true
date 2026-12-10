@@ -1,0 +1,48 @@
+{
+  "id": "2026-12-10-mandela-signs-final-constitution-at-sharpeville",
+  "slug": "2026-12-10-mandela-signs-final-constitution-at-sharpeville",
+  "date": "2026-12-10",
+  "year": 1996,
+  "title": "Mandela signs final constitution at Sharpeville",
+  "dek": "President Nelson Mandela signed South Africa’s final constitution into law today at Sharpeville on Human Rights Day.",
+  "body": "President Nelson Mandela signed South Africa’s final constitution into law today in Sharpeville. The ceremony took place at George Thabe Stadium in the township.\n\nSharpeville is the place where, on 21 March 1960, police fired on people protesting the pass laws and killed 69 of them. The signing was held on International Human Rights Day, the anniversary of the United Nations declaration of 1948. The choice of place and date made the meaning plain: a law of equal rights was affirmed where those rights had been denied.\n\nThe new text replaces the interim constitution in force since the 1994 elections. The Constitutional Assembly, chaired by Cyril Ramaphosa, drafted it over two years. The Constitutional Court certified the revised version on 4 December after an earlier draft failed to meet all the required principles.\n\nRamaphosa told the crowd that the day brought one law for one nation. Mandela signed the document and spoke of the nation’s highest aspirations. He paid tribute to those who died at Sharpeville and called on South Africans to build a society they could be proud of. Music and a fly-past marked the occasion.\n\nThe constitution, about 150 pages long, sets out a Bill of Rights that protects equality without regard to race or gender and recognises claims to dignity, housing, health care and education. It is scheduled to come into force on 4 February 1997.\n\nThe signature ends the formal legal transition out of apartheid. The constitution is now the supreme law of the land. It still matters because it turned a long negotiation into a lasting standard of rights, one that people in South Africa continue to invoke when they ask whether power is being used justly, and one that other countries still study when they write their own charters.",
+  "sources": [
+    {
+      "title": "Mandela signs SA Constitution into law",
+      "url": "https://sahistory.org.za/dated-event/mandela-signs-sa-constitution-law"
+    },
+    {
+      "title": "Mandela signs new South African constitution",
+      "url": "https://www.cnn.com/WORLD/9612/10/briefs/safrica.html"
+    },
+    {
+      "title": "The Constitution of the Republic of South Africa",
+      "url": "https://www.gov.za/documents/constitution/constitution-republic-south-africa-04-feb-1997"
+    },
+    {
+      "title": "FINAL MEDIA ARRANGEMENT: SIGNING OF NEW CONSTITUTION",
+      "url": "https://www.polity.org.za/polity/govdocs/pr/1996/pr1209.html"
+    },
+    {
+      "title": "Mandela signs new constitution into law",
+      "url": "https://www.irishtimes.com/news/mandela-signs-new-constitution-into-law-1.114972"
+    }
+  ],
+  "image": {
+    "alt": "Pen on an open document with a stadium outline behind.",
+    "model": "grok-imagine-image-2.0",
+    "aiGenerated": true,
+    "hero": {
+      "src": "/img/2026-12-10-mandela-signs-final-constitution-at-sharpeville-1200.webp",
+      "width": 1200,
+      "height": 675
+    },
+    "thumb": {
+      "src": "/img/2026-12-10-mandela-signs-final-constitution-at-sharpeville-480.webp",
+      "width": 480,
+      "height": 270
+    }
+  },
+  "publishedAt": "2026-12-10T19:09:20.419Z",
+  "model": "grok-4.7"
+}

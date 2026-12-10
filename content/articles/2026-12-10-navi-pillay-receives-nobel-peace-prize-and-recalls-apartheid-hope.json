@@ -1,0 +1,56 @@
+{
+  "id": "2026-12-10-navi-pillay-receives-nobel-peace-prize-and-recalls-apartheid-hope",
+  "slug": "2026-12-10-navi-pillay-receives-nobel-peace-prize-and-recalls-apartheid-hope",
+  "story": "South African jurist Navi Pillay received the 2026 Nobel Peace Prize at a ceremony in Oslo and said living through apartheid had shown her that change is possible.",
+  "topic": "Culture",
+  "place": "South Africa",
+  "title": "Navi Pillay receives Nobel Peace Prize and recalls apartheid hope",
+  "dek": "South African jurist Navi Pillay accepted the 2026 Nobel Peace Prize in Oslo and said living through apartheid had shown her that change is possible.",
+  "tags": [
+    "south-africa",
+    "nobel-peace-prize",
+    "oslo",
+    "international-law"
+  ],
+  "body": "Navi Pillay received the 2026 Nobel Peace Prize on Thursday at Oslo City Hall. The 85-year-old South African jurist told the audience that the defeat of apartheid had taught her fundamental change is possible, even when the world feels as if it is sliding backwards.\n\nShe grew up in Clairwood, a poor suburb of Durban, treated as a lesser human being because of the colour of her skin. She never expected apartheid to end in her lifetime. Neighbours with little to spare collected money so she could study law. Her grandparents had been brought from India as indentured labourers to work the sugar fields. From that start she defended political prisoners, carried clandestine messages to Robben Island, and represented Nelson Mandela. In 1995 she became the first non-white woman appointed to South Africa’s High Court.\n\nLater she sat as a judge on the Rwanda tribunal, where a judgment she helped deliver recognised rape as an act of genocide. She was a founding judge of the International Criminal Court and, from 2008 to 2014, United Nations High Commissioner for Human Rights. The Nobel Committee awarded her the prize for her efforts to promote peace and international law. In Oslo she returned to a single claim: there can be no sustainable peace without justice, because unaddressed grievances simply pass to the next generation.\n\n## Absences and sharp disagreements\n\nNot every invited guest came. Israel’s embassy declined to attend. The United States sent its deputy chief of mission rather than the ambassador. Pillay had chaired a UN commission of inquiry that reported evidence of war crimes, crimes against humanity and genocide by Israel in Gaza. Israel rejected the genocide finding. The commission also condemned the Hamas attacks of 7 October 2023, documented hostages and sexual violence, and called for accountability on all sides. Pillay said she had followed the facts and the law without fear or favour, and that she stood by the work despite attacks meant to undermine it.\n\nShe called United States sanctions on the International Criminal Court, imposed hours after the October announcement of her prize, disgraceful. She asked what message would be sent if the court’s work could be disrupted whenever powerful governments disliked its decisions. She has described criticism from President Donald Trump, who portrayed her as an obscure figure at the United Nations, as unfair and irresponsible, adding that she had not asked for the award.\n\n## A career placed in the spotlight\n\nPillay is the fifth South African Nobel Peace laureate, after Albert Luthuli, Desmond Tutu, Nelson Mandela and F.W. de Klerk, and the first woman from the country to receive it. She learned of the prize while in the Nuremberg courtroom where Nazi leaders were tried, records she had once found by chance as a student. History, it turns out, likes a long setup.\n\nLast month the International Court of Justice, where she served as an ad hoc judge, found for the first time that a state had committed genocide and ordered Myanmar to pay reparations to the Rohingya. South Africa’s own case against Israel at the same court has not yet reached a final judgment. Pillay has said accountability tends to arrive, though slowly. The prize itself will not stop any conflict. It does put a lifetime of careful legal work in public view at a moment when courts face sanctions and open disregard. Her evidence that dark periods can end remains the end of the system that once defined her own country.",
+  "sources": [
+    {
+      "title": "Nobel Peace Prize laureate Pillay says living through apartheid taught her change is possible",
+      "url": "https://www.reuters.com/world/nobel-peace-prize-laureate-pillay-says-living-through-apartheid-taught-her-2026-12-10/"
+    },
+    {
+      "title": "Navi Pillay: There can be no peace without justice",
+      "url": "https://mg.co.za/news/south-africa/2026-12-10-navi-pillay-there-can-be-no-peace-without-justice/"
+    },
+    {
+      "title": "Navi Pillay – Nobel Prize lecture",
+      "url": "https://www.nobelprize.org/prizes/peace/2026/pillay/lecture/"
+    },
+    {
+      "title": "Award ceremony speech",
+      "url": "https://www.nobelprize.org/prizes/peace/2026/ceremony-speech/"
+    }
+  ],
+  "publishedAt": "2026-12-10T18:54:09.187Z",
+  "models": {
+    "find": "grok-4.7",
+    "write": "grok-4.7",
+    "draw": "grok-imagine-image-2.0",
+    "history": "grok-4.7"
+  },
+  "image": {
+    "alt": "Symbolic still life of a gavel, law book and olive branch in a quiet hall.",
+    "model": "grok-imagine-image-2.0",
+    "aiGenerated": true,
+    "hero": {
+      "src": "/img/2026-12-10-navi-pillay-receives-nobel-peace-prize-and-recalls-apartheid-hope-1200.webp",
+      "width": 1200,
+      "height": 675
+    },
+    "thumb": {
+      "src": "/img/2026-12-10-navi-pillay-receives-nobel-peace-prize-and-recalls-apartheid-hope-480.webp",
+      "width": 480,
+      "height": 270
+    }
+  }
+}

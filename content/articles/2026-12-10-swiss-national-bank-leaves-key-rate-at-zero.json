@@ -1,0 +1,52 @@
+{
+  "id": "2026-12-10-swiss-national-bank-leaves-key-rate-at-zero",
+  "slug": "2026-12-10-swiss-national-bank-leaves-key-rate-at-zero",
+  "story": "The Swiss National Bank left its key interest rate unchanged at zero percent on Thursday while monitoring early signs of broader inflation.",
+  "topic": "Business",
+  "place": "Switzerland",
+  "title": "Swiss National Bank leaves key rate at zero",
+  "dek": "The Swiss National Bank kept its policy rate at zero percent on Thursday while noting early signs of broader inflation that remain limited so far.",
+  "tags": [
+    "switzerland",
+    "snb",
+    "inflation",
+    "interest-rates"
+  ],
+  "body": "The Swiss National Bank left its key policy rate unchanged at zero percent on Thursday. This was the sixth quarterly meeting in a row without a change, and the rate has stood at zero since June 2025. President Martin Schlegel said the bank is seeing initial signs of broader inflation dynamics, though medium-term pressure has risen only slightly so far. Officials will watch closely for second-round effects and will not hesitate to adjust policy if needed to keep prices stable.\n\nInflation climbed from 0.8 percent in August to 1.4 percent in November. Oil products drove part of the increase, along with tourism, food, clothing and consumer electronics. The reading remains well inside the bank’s zero-to-two-percent definition of price stability and is low by international standards. Many other countries have faced sharper rises linked to higher energy costs from the situation in the Middle East.\n\n## Forecasts edge higher\n\nThe bank’s conditional inflation forecast assumes the policy rate stays at zero. It sees average inflation of 0.7 percent in 2026, then 0.9 percent in both 2027 and 2028. Those later figures mark a small upward revision. Inflation is expected to decline again during 2027 as elevated energy inflation eases, before rising modestly later. The path of energy prices remains uncertain.\n\nGrowth in Switzerland looks solid. The bank forecasts expansion of 1.7 percent this year and around 1.5 percent in 2027. Unemployment has changed little recently after rising for three years, and capacity utilisation has improved. The main risks come from global developments and the exchange rate.\n\n## Watching the franc and the neighbours\n\nOther major central banks are raising rates. The US Federal Reserve increased its rate by a quarter point on Wednesday and signalled more rises ahead. The European Central Bank and the Bank of England are expected to follow next week. Switzerland’s zero rate remains the lowest among large economies.\n\nThe franc softened after the announcement. The dollar rose 0.5 percent to 0.857 francs and the euro gained 0.2 percent to 0.931 francs. The bank repeated that it is willing to act in the foreign-exchange market if necessary. A weaker currency can make imports dearer, so officials are alert to whether price increases are spreading beyond energy.\n\nFor people living in Switzerland the decision keeps borrowing costs low for the time being, while returns on savings stay modest. Some analysts see the language as preparing for a possible small increase in 2027. Others expect rates to remain at zero through next year unless home-grown inflation picks up or the franc weakens sharply. The bank has given no schedule. For now it seems content to sit on that pleasantly round number and keep watching. Whether the early signs of broader inflation fade or take hold will decide how long zero remains comfortable.",
+  "sources": [
+    {
+      "title": "Introductory remarks, news conference",
+      "url": "https://www.snb.ch/en/publications/communication/speeches-restricted/ref_20261210_mslanmargpe"
+    },
+    {
+      "title": "SNB holds rates at zero, but signals readiness to hike to curb inflation",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/10/snb-holds-rates-at-zero-but-signals-readiness-to-hike-to-curb-inflation"
+    },
+    {
+      "title": "SNB Keeps Rate at Zero While Stepping Up Inflation Vigilance",
+      "url": "https://www.swissinfo.ch/eng/snb-keeps-rate-at-zero-while-stepping-up-inflation-vigilance/92518388"
+    }
+  ],
+  "publishedAt": "2026-12-10T19:03:15.399Z",
+  "models": {
+    "find": "grok-4.7",
+    "write": "grok-4.7",
+    "draw": "grok-imagine-image-2.0",
+    "history": "grok-4.7"
+  },
+  "image": {
+    "alt": "Zero numeral and thermometer on a table with mountain outline.",
+    "model": "grok-imagine-image-2.0",
+    "aiGenerated": true,
+    "hero": {
+      "src": "/img/2026-12-10-swiss-national-bank-leaves-key-rate-at-zero-1200.webp",
+      "width": 1200,
+      "height": 675
+    },
+    "thumb": {
+      "src": "/img/2026-12-10-swiss-national-bank-leaves-key-rate-at-zero-480.webp",
+      "width": 480,
+      "height": 270
+    }
+  }
+}

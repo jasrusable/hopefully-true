@@ -1,0 +1,56 @@
+{
+  "id": "2026-12-10-ramaphosa-marks-30-years-of-the-constitution-and-calls-for-dialogue",
+  "slug": "2026-12-10-ramaphosa-marks-30-years-of-the-constitution-and-calls-for-dialogue",
+  "story": "President Cyril Ramaphosa marked 30 years since the signing of South Africa’s Constitution at Constitution Hill in Johannesburg and called on citizens to take part in a National Dialogue.",
+  "topic": "Politics",
+  "place": "South Africa",
+  "title": "Ramaphosa marks 30 years of the constitution and calls for dialogue",
+  "dek": "President Cyril Ramaphosa marked 30 years since the constitution was signed and urged South Africans to join a National Dialogue due to start in 2027.",
+  "tags": [
+    "south-africa",
+    "constitution",
+    "cyril-ramaphosa",
+    "national-dialogue"
+  ],
+  "body": "On Thursday at Constitution Hill in Johannesburg, President Cyril Ramaphosa marked 30 years since Nelson Mandela signed South Africa’s constitution into law. He signed the Bill of Rights in a symbolic gesture at the Constitutional Court and lit the Flame of Democracy, first lit in 2011. The day was also International Human Rights Day, the date Mandela chose in 1996 when he signed the document in Sharpeville.\n\nRamaphosa called the constitution the country’s true birth certificate, the text that gave legal form to generations of struggle for freedom, justice and equality. Constitution Hill, once a prison where dignity was denied, now holds the highest court in the land. He said the site recalls the country South Africa was, the country it has become, and the country it still hopes to be.\n\nPoverty, inequality and unemployment still plague the land, he said, and for many people the socio-economic rights in the constitution remain a promise on paper rather than a lived reality. He pointed to gains that are easy to treat as ordinary: free speech, a free press, contested elections, and a judiciary in which nearly half the judges are women, led by Chief Justice Mandisa Maya, up from two in 1994. He said the constitution had held through state capture attempts, political turbulence and unrest.\n\nDeputy Chief Justice Dunstan Mlambo, also speaking at the hill, asked judges to recognise their own prejudices and self-interest, which can stand in the way of the constitution they serve. A birth certificate, as any parent knows, does not by itself raise the child.\n\n## A dialogue still mostly on paper\n\nTo narrow the gap, Ramaphosa said the National Dialogue would begin in earnest next year, after 18 months of preparation. He asked that it reach every village, township and suburb, and that churches, mosques, schools and universities become places where citizens help write the next chapter. He recalled that the constitution itself drew on tens of thousands of public submissions.\n\nThe day before, in Parliament, the project looked less ready. Of an approved budget of R220.9 million for August 2025 to October 2026, only R14.7 million had been spent by October. The steering committee started late, and November’s local government elections meant only pilot dialogues this year, with ward and sector meetings planned from the start of 2027 and paid for from the unused money.\n\n## Why the gap still matters\n\nSouth Africa’s constitution is admired abroad for making rights to housing, health care, water and education enforceable in court. Admiration does not staff a clinic or create a wage. The day’s theme was “One Constitution, One Nation – Reflect, Renew, Recommit”. The Reserve Bank unveiled anniversary coins, including a R2 piece inscribed with the right to education, but whether the 2027 meetings change anything a coin cannot remains to be seen.",
+  "sources": [
+    {
+      "title": "President Ramaphosa reaffirms constitutional commitment as SA marks 30 years of democracy's foundation",
+      "url": "https://www.sanews.gov.za/south-africa/president-ramaphosa-reaffirms-constitutional-commitment-sa-marks-30-years-democracys"
+    },
+    {
+      "title": "President Cyril Ramaphosa: Commemoration of the 30th anniversary of signing of Constitution of the Republic of South Africa",
+      "url": "https://www.gov.za/news/speeches/president-cyril-ramaphosa-commemoration-30th-anniversary-signing-constitution"
+    },
+    {
+      "title": "Surplus funds to fund National Dialogue",
+      "url": "https://www.sanews.gov.za/south-africa/surplus-funds-fund-national-dialogue"
+    },
+    {
+      "title": "SA's final Constitution celebrated as the country’s ‘birth certificate’",
+      "url": "https://ewn.co.za/2026/12/10/sas-final-constitution-celebrated-as-the-country-s-birth-certificate"
+    }
+  ],
+  "publishedAt": "2026-12-10T18:57:12.418Z",
+  "models": {
+    "find": "grok-4.7",
+    "write": "grok-4.7",
+    "draw": "grok-imagine-image-2.0",
+    "history": "grok-4.7"
+  },
+  "image": {
+    "alt": "An open book and a small flame before old brick and a modern building.",
+    "model": "grok-imagine-image-2.0",
+    "aiGenerated": true,
+    "hero": {
+      "src": "/img/2026-12-10-ramaphosa-marks-30-years-of-the-constitution-and-calls-for-dialogue-1200.webp",
+      "width": 1200,
+      "height": 675
+    },
+    "thumb": {
+      "src": "/img/2026-12-10-ramaphosa-marks-30-years-of-the-constitution-and-calls-for-dialogue-480.webp",
+      "width": 480,
+      "height": 270
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "2026-12-11-switzerland-will-not-play-russia-at-hockey-worlds-if-war-continues",
+  "slug": "2026-12-11-switzerland-will-not-play-russia-at-hockey-worlds-if-war-continues",
+  "story": "The Swiss Ice Hockey Federation said Switzerland will refuse to play Russia at the men’s World Championship in May if the war in Ukraine continues.",
+  "topic": "Sport",
+  "place": "Switzerland",
+  "title": "Switzerland will not play Russia at hockey worlds if war continues",
+  "dek": "The Swiss Ice Hockey Federation said it will not face Russia at May’s men’s World Championship in Germany unless the war in Ukraine ends.",
+  "tags": [
+    "switzerland",
+    "ice-hockey",
+    "russia",
+    "ukraine"
+  ],
+  "body": "The Swiss Ice Hockey Federation confirmed on Thursday that Switzerland will not play Russia at the men’s World Championship in Germany next May if the war in Ukraine continues. A spokesperson told Reuters the refusal holds “unless there is peace,” and that the same position applies to junior and under-18 games if those fixtures arise.\n\nPresident Marc Lüthi had already set out the line on Monday, at a briefing on his first 100 days in office. If the fighting has not changed by May, he said, there is a 99.9 percent chance Switzerland will not face Russia. Such a match would not fit the moral principles the federation holds.\n\nA final decision can wait, he added, because the picture could change: if peace is agreed, Switzerland would play. He has also said he dislikes punishing young Russian players for decisions taken by their country’s leadership.\n\n## How the ban was lifted, on paper\n\nRussian teams have been barred from most International Ice Hockey Federation events since the invasion of Ukraine in February 2022. On 30 October the Court of Arbitration for Sport in Lausanne ruled that the federation had not produced enough evidence of security risks to justify extending that ban through the 2026-27 season. The court ordered Russian teams into five championships. It left open whether they would play under a neutral flag.\n\nThe international federation has appealed to the Swiss Federal Tribunal, questioning the independence of two of the three arbitrators. Russia’s federation calls the appeal groundless. A decision is still pending.\n\nMeanwhile eight other teams have said they will not play Russia at the men’s championship while the war goes on: Austria, the Czech Republic, Denmark, Finland, Latvia, Norway, Sweden and Ukraine. Switzerland’s spokesperson said the Swiss view matches theirs.\n\n## Borders, boycotts and a full draw\n\nCanada has barred Russian and Belarusian athletes and officials from the world juniors, which open on 26 December in Edmonton and Red Deer. The Czech government will deny entry to Russian athletes for the women’s under-18 tournament in Ostrava in January. Those two games will not be played.\n\nThe men’s championship runs from 13 to 30 May 2027 in Düsseldorf, Gelsenkirchen and Mannheim. Germany’s government said in November that refusals by teams and sponsors would make the event effectively impossible if Russia took part. Visas will be looked at one by one. The German federation wants the tournament to stay in Germany.\n\nWith nine countries unwilling to face Russia, a 16-team schedule is difficult to complete. Russia’s return to the top event is therefore still blocked in practice, even though the formal ban was set aside.\n\n## What is not yet known\n\nThe 0.1 percent Lüthi left open is a narrow patch of ice. The Swiss position turns on whether the war continues. It is also still unknown whether the Federal Tribunal will disturb the Lausanne ruling, and whether any Russian squad would receive German visas. Until those questions move, Switzerland will prepare for a championship without a game against Russia.",
+  "sources": [
+    {
+      "title": "Ice Hockey-Switzerland joins nations refusing to play Russia at men's worlds",
+      "url": "https://www.reuters.com/sports/ice-hockey-switzerland-joins-nations-refusing-play-russia-mens-worlds-2026-12-10/"
+    },
+    {
+      "title": "Marc Lüthi: «Nous ne jouerons pas contre la Russie au Mondial à 99,9 %»",
+      "url": "https://www.20min.ch/fr/story/hockey-sur-glace-nous-ne-jouerons-pas-contre-la-russie-au-mondial-a-999-103681280"
+    },
+    {
+      "title": "Eishockeyboss stellt klar: Wir spielen an der WM zu 99,9 Prozent nicht gegen Russland",
+      "url": "https://www.20min.ch/story/eishockeyboss-stellt-klar-wir-spielen-an-der-wm-zu-999-prozent-nicht-gegen-russland-103680745"
+    },
+    {
+      "title": "CAS rules that Russia can compete in world championships",
+      "url": "https://www.reuters.com/sports/cas-rules-that-russia-can-compete-world-championships-2026-10-30/"
+    },
+    {
+      "title": "IIHF to appeal CAS ruling on Russia to Swiss Federal Tribunal",
+      "url": "https://www.reuters.com/sports/iihf-appeal-cas-ruling-russia-swiss-federal-tribunal-2026-11-25/"
+    }
+  ],
+  "publishedAt": "2026-12-11T03:43:51.590Z",
+  "models": {
+    "find": "grok-4.7",
+    "write": "grok-4.7",
+    "draw": "grok-imagine-image-2.0",
+    "history": "grok-4.7"
+  },
+  "image": {
+    "alt": "Empty ice rink with unused sticks and a closed gate.",
+    "model": "grok-imagine-image-2.0",
+    "aiGenerated": true,
+    "hero": {
+      "src": "/img/2026-12-11-switzerland-will-not-play-russia-at-hockey-worlds-if-war-continues-1200.webp",
+      "width": 1200,
+      "height": 675
+    },
+    "thumb": {
+      "src": "/img/2026-12-11-switzerland-will-not-play-russia-at-hockey-worlds-if-war-continues-480.webp",
+      "width": 480,
+      "height": 270
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "2026-12-11-researchers-shape-39-carbon-atoms-into-a-christmas-tree",
+  "slug": "2026-12-11-researchers-shape-39-carbon-atoms-into-a-christmas-tree",
+  "story": "Swiss researchers helped create what is believed to be the world’s smallest Christmas tree, a molecule of 39 carbon atoms that can appear to light up under special microscopes.",
+  "topic": "Science",
+  "place": "Switzerland",
+  "title": "Researchers shape 39 carbon atoms into a Christmas tree",
+  "dek": "An international team including Swiss scientists has made a molecule of 39 carbon atoms that looks like a Christmas tree and appears to light up under special microscopes.",
+  "tags": [
+    "switzerland",
+    "science",
+    "quantum",
+    "empa"
+  ],
+  "body": "Researchers in Switzerland, Portugal and Germany have made a molecule shaped like a Christmas tree. Named Christmascene, it contains 39 carbon atoms and stands about one nanometre tall, or one millionth of a millimetre. About 50,000 of the molecules placed side by side would match the width of a human hair. Swiss reporting has described it as what is believed to be the world’s smallest Christmas tree.\n\nThe Swiss partners work at Empa, the federal laboratories for materials science and technology in Dübendorf. They joined colleagues from the International Iberian Nanotechnology Laboratory in Portugal, TU Dresden and the Max Planck Institute of Microstructure Physics in Germany. The group announced the molecule on 10 December.\n\nThe tree does not produce light the way a household decoration does. An atomic force microscope, whose sharp tip senses minute forces, maps the rings of carbon atoms and shows the tree outline. A scanning tunnelling microscope then examines the molecule’s electronic quantum states by varying the voltage. Each state has its own energy and spatial pattern. When those patterns are shown in different colours, they look like lights turning on and off.\n\nA short video sets the changing patterns to Carol of the Bells. The Max Planck Institute notes that the coloured patterns are simulations of where the electrons would be found at each energy, while the microscope images of the structure are real measurements. The effect is a visualisation, not a glow anyone could see with the naked eye.\n\n## From a design sketch to a real molecule\n\nThe Christmas tree shape was a surprise. The researchers’ main work is on open-shell nanographenes, tiny fragments of graphene in which the arrangement of atoms leaves some electrons unpaired. Those electrons carry a quantum property called spin, so the molecules can be magnetic even though they contain no iron or cobalt. Connecting them lets the team build chains of interacting spins and study quantum magnetism. Earlier results from the collaboration have appeared in journals including Nature, Nature Nanotechnology and Nature Materials.\n\nTriangular molecules known as triangulenes are useful because larger versions can carry larger magnetic moments. Their unpaired electrons also make them reactive, and neighbouring molecules tend to form unwanted bonds. While testing ways to protect the edges with extra carbon rings, the team removed two of those extensions from one design. The remaining outline resembled a Christmas tree, and they chose to make it.\n\nCreating the molecule meant working backwards. Chemists designed a precursor that could be made with ordinary laboratory methods, deposited it on a metal surface and heated it under ultra-high vacuum. The heat formed the new carbon-carbon bonds. Empa scientist Wenze Gao has said the tree shows how a structure can be drawn on paper, made in the lab and checked with atomic precision. A colleague at TU Dresden called the synthesis an entertaining challenge.\n\n## Why a festive molecule still counts\n\nChristmascene is not planned as a device. It shows the control researchers now have over both the shape and the quantum properties of these carbon molecules. The same methods are being used to develop carbon-based materials for future quantum technologies, though any practical uses remain a longer-term aim rather than something ready for daily life.\n\nQuantum ideas can feel abstract. A familiar outline, even one that exists only under a microscope, can make the patterns easier to notice. João Henriques of the Portuguese laboratory has said their beauty is recognisable even to someone who knows nothing about nanoscience.\n\nFor readers in Switzerland, the work sits inside Empa’s longer research on nanographenes and quantum spins. The tree will not stand in any living room, and there is no space under it for presents. It does show that precise science can still leave room for a moment of play, and that a structure smaller than almost anything in daily life can be designed, built and verified one atom at a time. Whether it is strictly the smallest Christmas tree ever made is harder to certify than the measurements themselves. What is clear is the scale, the method and the research behind it.",
+  "sources": [
+    {
+      "title": "\"Christmascene\": A Christmas tree illuminated by quantum physics",
+      "url": "https://www.admin.ch/en/newnsb/zxLuwCDmpUy5"
+    },
+    {
+      "title": "A Christmas tree illuminated by quantum physics",
+      "url": "https://www.mpi-halle.mpg.de/christmascene"
+    },
+    {
+      "title": "Swiss researchers help create world’s smallest Christmas tree",
+      "url": "https://www.swissinfo.ch/eng/research-frontiers/researchers-create-a-christmas-tree-in-nano-scale/92520005"
+    }
+  ],
+  "publishedAt": "2026-12-11T03:40:24.430Z",
+  "models": {
+    "find": "grok-4.7",
+    "write": "grok-4.7",
+    "draw": "grok-imagine-image-2.0",
+    "history": "grok-4.7"
+  },
+  "image": {
+    "alt": "Symbolic drawing of a molecular Christmas tree made of carbon rings.",
+    "model": "grok-imagine-image-2.0",
+    "aiGenerated": true,
+    "hero": {
+      "src": "/img/2026-12-11-researchers-shape-39-carbon-atoms-into-a-christmas-tree-1200.webp",
+      "width": 1200,
+      "height": 675
+    },
+    "thumb": {
+      "src": "/img/2026-12-11-researchers-shape-39-carbon-atoms-into-a-christmas-tree-480.webp",
+      "width": 480,
+      "height": 270
+    }
+  }
+}

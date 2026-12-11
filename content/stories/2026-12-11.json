@@ -1,0 +1,43 @@
+[
+  {
+    "story": "Swiss researchers helped create what is believed to be the world’s smallest Christmas tree, a molecule of 39 carbon atoms that can appear to light up under special microscopes.",
+    "topic": "Science",
+    "place": "Switzerland",
+    "sources": [
+      "https://www.swissinfo.ch/eng/research-frontiers/researchers-create-a-christmas-tree-in-nano-scale/92520005"
+    ]
+  },
+  {
+    "story": "The Swiss Ice Hockey Federation said Switzerland will refuse to play Russia at the men’s World Championship in May if the war in Ukraine continues.",
+    "topic": "Sport",
+    "place": "Switzerland",
+    "sources": [
+      "https://www.reuters.com/sports/ice-hockey-switzerland-joins-nations-refusing-play-russia-mens-worlds-2026-12-10/"
+    ]
+  },
+  {
+    "story": "A new generation of Nightjet overnight trains, with lockable mini-cabins for solo travellers, began running between Zurich and Amsterdam.",
+    "topic": "Technology",
+    "place": "Switzerland",
+    "sources": [
+      "https://www.swissinfo.ch/eng/climate-solutions/maiden-journey-of-the-new-nightjet-from-zurich-to-amsterdam/92517237"
+    ]
+  },
+  {
+    "story": "British American Tobacco ended 51 years of cigarette manufacturing at its Heidelberg factory in South Africa, citing the illicit trade and affecting about 230 jobs.",
+    "topic": "Business",
+    "place": "South Africa",
+    "sources": [
+      "https://www.ewn.co.za/2026/12/10/the-last-cigarette-bat-closes-heidelberg-factory-after-51-years",
+      "https://www.citizen.co.za/heidelberg-nigel-heraut/news-headlines/local-news/2026/12/09/bat-heidelberg-closes-its-doors-after-51-years-2/"
+    ]
+  },
+  {
+    "story": "The South African Weather Service launched daily rip-current forecasts for 197 beaches in three provinces to help holidaymakers and lifeguards avoid dangerous swimming conditions.",
+    "topic": "Health",
+    "place": "South Africa",
+    "sources": [
+      "https://www.sanews.gov.za/south-africa/saws-launches-expanded-rip-current-hazard-forecasting-service"
+    ]
+  }
+]

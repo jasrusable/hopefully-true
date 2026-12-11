@@ -1,0 +1,60 @@
+{
+  "id": "2026-12-11-lockable-solo-cabins-join-the-zurich-to-amsterdam-night-train",
+  "slug": "2026-12-11-lockable-solo-cabins-join-the-zurich-to-amsterdam-night-train",
+  "story": "A new generation of Nightjet overnight trains, with lockable mini-cabins for solo travellers, began running between Zurich and Amsterdam.",
+  "topic": "Technology",
+  "place": "Switzerland",
+  "title": "Lockable solo cabins join the Zurich to Amsterdam night train",
+  "dek": "A newer Nightjet, with lockable mini-cabins for solo travellers, has started on the existing overnight run between Zurich and Amsterdam.",
+  "tags": [
+    "zurich",
+    "amsterdam",
+    "night-trains",
+    "sbb"
+  ],
+  "body": "The Zurich to Amsterdam night train is not new. It has run for years via Basel. On the evening of 9 December 2026 the latest Nightjet took over the service, and was met the next morning at Amsterdam Centraal.\n\nThere it was named City of Amsterdam. Dutch trade press reported a short ceremony with water from the Amstel, the Rhine and the Danube. The arrival was more than an hour late. NS said a passenger fell ill and the crew called the emergency services. How that person fared has not been reported.\n\n## Privacy, at capsule size\n\nThe change for people travelling alone is the mini-cabin. It is a lockable pod a little under two metres long, with a reading light, a folding table and a locker beside it for shoes and a small bag. There is no basin inside. It is closer to a capsule hotel than to a private room.\n\nCouchettes are now four-berth, with fixed beds. The old six-berth compartments are not on this generation. ÖBB says every sleeping compartment has its own toilet and a shower. In practice the ordinary ones use a compact shower hose, while two Comfort Plus compartments on each train have a separate cubicle. Wifi is free, sockets are fitted, and a low-floor entrance leads to an accessible couchette and toilet.\n\nSeats stay for cheaper tickets and for partial trips, including late and early links through Frankfurt Airport, Cologne and Düsseldorf. The full run is about eleven hours, from evening to morning. Fares change with the date and with how early you book. A price quoted on launch day will not be the price next month.\n\n## A better carriage, not a bigger map\n\nAmsterdam is the third night destination from Zurich to get these trains, after Hamburg from December 2025 and Vienna from June 2026. SBB runs it with ÖBB, Deutsche Bahn and NS International. Matthias Bütler of SBB called Amsterdam one of the most popular night destinations from Switzerland.\n\nThe carriages were expected a year earlier. Dutch reporting said older Swiss coaches stayed on the route after a planned night train from Basel to Malmö was dropped, when subsidy for it did not come through. About 600,000 people a year use the eight night lines to and from Switzerland. SBB says it wants better quality on those lines, not new night routes.\n\nKeystone-SDA reported around ten times less carbon dioxide than flying. That multiple was not accompanied by its workings, so it is best read as an estimate. The direction of the gap is not in doubt.\n\nFor anyone based in Switzerland, the useful part is simple. Leave after dinner, sleep behind a locked door, and step out in Utrecht or Amsterdam in the morning. The Dutch ambassador, Karin Mössenlechner, called that a good way to start seeing the country. A locked door is a modest luxury. On a night train, it is also the point.",
+  "sources": [
+    {
+      "title": "New Nightjet train takes first journey from Zurich to Amsterdam",
+      "url": "https://www.swissinfo.ch/eng/climate-solutions/maiden-journey-of-the-new-nightjet-from-zurich-to-amsterdam/92517237"
+    },
+    {
+      "title": "Eerste Nightjet van en naar Zürich gedoopt als City of Amsterdam",
+      "url": "https://www.treinreiziger.nl/eerste-nightjet-van-en-naar-zurich-gedoopt-als-city-of-amsterdam/"
+    },
+    {
+      "title": "Nightjet naar Zürich als ‘City of Amsterdam’ gedoopt",
+      "url": "https://www.spoorpro.nl/trein/2026/12/10/nightjet-naar-zurich-als-city-of-amsterdam-gedoopt/"
+    },
+    {
+      "title": "Neuer Nightjet nach Amsterdam",
+      "url": "https://zuerioberland24.ch/articles/424959-neuer-nightjet-nach-amsterdam"
+    },
+    {
+      "title": "Nieuwe Nightjet-treinen rijden vanaf half december ook tussen Amsterdam en Zürich",
+      "url": "https://www.treinreiziger.nl/nieuwe-nightjet-treinen-rijden-vanaf-half-december-ook-tussen-amsterdam-en-zurich/"
+    }
+  ],
+  "publishedAt": "2026-12-11T03:47:13.584Z",
+  "models": {
+    "find": "grok-4.7",
+    "write": "grok-4.7",
+    "draw": "grok-imagine-image-2.0",
+    "history": "grok-4.7"
+  },
+  "image": {
+    "alt": "Night train carriage with a lit cabin window and a lock.",
+    "model": "grok-imagine-image-2.0",
+    "aiGenerated": true,
+    "hero": {
+      "src": "/img/2026-12-11-lockable-solo-cabins-join-the-zurich-to-amsterdam-night-train-1200.webp",
+      "width": 1200,
+      "height": 675
+    },
+    "thumb": {
+      "src": "/img/2026-12-11-lockable-solo-cabins-join-the-zurich-to-amsterdam-night-train-480.webp",
+      "width": 480,
+      "height": 270
+    }
+  }
+}

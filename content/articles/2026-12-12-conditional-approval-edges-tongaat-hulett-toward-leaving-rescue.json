@@ -1,0 +1,60 @@
+{
+  "id": "2026-12-12-conditional-approval-edges-tongaat-hulett-toward-leaving-rescue",
+  "slug": "2026-12-12-conditional-approval-edges-tongaat-hulett-toward-leaving-rescue",
+  "story": "South Africa’s trade department and the Industrial Development Corporation approved a step that could let sugar firm Tongaat Hulett leave business rescue and protect thousands of jobs in KwaZulu-Natal.",
+  "topic": "Business",
+  "place": "South Africa",
+  "title": "Conditional approval edges Tongaat Hulett toward leaving rescue",
+  "dek": "South Africa conditionally approved a state share subscription that could let Tongaat Hulett leave business rescue, though growers are still owed money and other conditions remain.",
+  "tags": [
+    "tongaat-hulett",
+    "kwazulu-natal",
+    "sugar-industry",
+    "idc"
+  ],
+  "body": "The Department of Trade, Industry and Competition has granted conditional approval for the Industrial Development Corporation to subscribe for shares in Vision Investments 155, the vehicle lined up to take over Tongaat Hulett. Officials say this opens a way out of business rescue. It does not finish the exit. Other conditions still have to be met before the state lender becomes an equity partner.\n\nTongaat employs about 2,600 people and supports more than 25,500 jobs around its three mills, a refinery and an animal-feeds plant in KwaZulu-Natal. Thousands of growers rely on those mills. Officials put the sugar industry at about R26 billion a year in KwaZulu-Natal and Mpumalanga, and Tongaat’s South African operations at about R9.3 billion of GDP.\n\n## Not saved yet\n\nThe company entered business rescue in October 2022, after an accounting scandal. Creditors adopted a Vision-centred plan in January 2024, but a liquidation bid was withdrawn only in June after an IDC funding deal. The shares left the JSE on 3 November, sale agreements lapsed again on 30 November, and any extension depends on money and on the plan being workable.\n\nThe delay has already hit the cane fields. In late November the practitioners stopped taking deliveries and ended the season early, because an extra R350 million from the IDC had not arrived. As of 30 November that increase had not been signed or paid, and only part of the October grower payment had gone out. In early December, chief executive Gavin Dalgleish said a substantial balance was still outstanding. Thursday’s announcement restates the R350 million approval and an extension to 31 March 2027, intended to help pay growers, but it does not confirm that the cash has moved.\n\n## One condition, not the last\n\nMinisterial approval under the Public Finance Management Act was one of the main conditions for closing, and the practitioners were told the application went in on 26 November. Thursday’s decision appears to meet that step, though the department still calls the approval conditional. At the end of November, a settlement with the South African Sugar Association, Vision’s future funding, and approvals in Zimbabwe, Botswana and Mozambique were also still open. Public statements do not yet show which of those are now done.\n\nThe IDC has already spent more than R1 billion on maintenance during the rescue. The department says the approval balances the IDC’s own finances with the need to protect the KwaZulu-Natal economy. It also acknowledges concerns from the Zulu Royal House, traditional leaders and Parliament about transparency and the protection of jobs and growers. Parliament’s trade committee welcomed the announcement.\n\nIf the other conditions are met and the extra funding is actually paid, Tongaat can move toward leaving rescue and preparing the mills for next season. If they are not, the practitioners have warned they may have to ask a court to end the rescue and liquidate the company. A press milestone is not a mill payment. For growers still owed for cane they have already cut, that is the part that counts.",
+  "sources": [
+    {
+      "title": "Trade, Industry and Competition and Industrial Development Corporation announce significant milestone in rescue of Tongaat Hulett Limited",
+      "url": "https://www.gov.za/news/media-statements/trade-industry-and-competition-and-industrial-development-corporation"
+    },
+    {
+      "title": "Government moves to save Tongaat Hulett and protect thousands of jobs",
+      "url": "https://sundayworld.co.za/business/government-moves-to-save-tongaat-hulett-and-protect-thousands-of-jobs/"
+    },
+    {
+      "title": "Tongaat Hulett business rescue status report, 30 November 2026",
+      "url": "https://www.tongaat.com/wp-content/uploads/2026/12/THL-BR-Status-Report-Update-and-CoR-125.1-November-2026.pdf"
+    },
+    {
+      "title": "Sugar cane growers await outstanding payments from THL",
+      "url": "https://www.farmersweekly.co.za/agri-news/south-africa/sugar-cane-growers-await-outstanding-payments-from-thl/"
+    },
+    {
+      "title": "Tongaat Hulett secures R2.5bn IDC funding extension",
+      "url": "https://sabusinessintegrator.co.za/tongaat-hulett-idc-funding-extension/"
+    }
+  ],
+  "publishedAt": "2026-12-12T03:50:09.224Z",
+  "models": {
+    "find": "grok-4.7",
+    "write": "grok-4.7",
+    "draw": "grok-imagine-image-2.0",
+    "history": "grok-4.7"
+  },
+  "image": {
+    "alt": "Sugarcane fields beside a closed mill gate and a stack of documents.",
+    "model": "grok-imagine-image-2.0",
+    "aiGenerated": true,
+    "hero": {
+      "src": "/img/2026-12-12-conditional-approval-edges-tongaat-hulett-toward-leaving-rescue-1200.webp",
+      "width": 1200,
+      "height": 675
+    },
+    "thumb": {
+      "src": "/img/2026-12-12-conditional-approval-edges-tongaat-hulett-toward-leaving-rescue-480.webp",
+      "width": 480,
+      "height": 270
+    }
+  }
+}

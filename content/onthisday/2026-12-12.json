@@ -1,0 +1,36 @@
+{
+  "id": "2026-12-12-federal-assembly-fixes-the-proportions-of-the-swiss-cross",
+  "slug": "2026-12-12-federal-assembly-fixes-the-proportions-of-the-swiss-cross",
+  "date": "2026-12-12",
+  "year": 1889,
+  "title": "Federal Assembly fixes the proportions of the Swiss cross",
+  "dek": "The Federal Assembly in Bern adopted a decree that sets the exact proportions of the white cross on the national coat of arms.",
+  "body": "The Federal Assembly meeting in Bern has today adopted a decree that fixes the proportions of the white cross in the coat of arms of the Swiss Confederation.\n\nThe new text declares that the federal arms show an upright, free-standing white cross on a red field. The four arms are equal to one another, and each is one-sixth longer than it is wide. The Federal Council is charged with putting the decision into effect. The decree takes force immediately and supplements the resolution of the old federal diet of 4 July 1815, which had already named the white cross on red as the national emblem and seal but had not settled its exact measurements.\n\nThe question had grown unsettled in recent years. Seals and coins struck since 1815 had generally followed a ratio of seven parts in length to six in width. Later in the century, however, some designers began to draw the cross as five equal squares. After a parliamentary request in June, the Federal Council asked the federal archives to examine the historical record. In its message of 12 November, signed by President Bernhard Hammer, the Council concluded that the slightly elongated form was the traditional one. It described the cross as both a Christian symbol and the field sign of the old Confederacy, not a purely geometric figure, and recommended that this form be made law.\n\nThe Assembly agreed. It chose not to prescribe the shape of the shield that surrounds the cross, leaving that detail to the practical needs and tastes of the day so that the emblem could be adapted for seals, coins, flags and printed documents without further dispute.\n\nThe white cross on red has long marked Swiss soldiers, ships and public buildings. By writing its proportions into federal law, today’s decision gives printers, engravers and officials a single standard to follow.\n\nMore than a century later the same measurements still define the Swiss cross, appearing on the national flag, the federal coat of arms and countless ordinary objects across the country. A quiet vote in parliament has proved more lasting than many louder events of its time.",
+  "sources": [
+    {
+      "title": "Coat of arms of Switzerland",
+      "url": "https://en.wikipedia.org/wiki/Coat_of_arms_of_Switzerland"
+    },
+    {
+      "title": "Botschaft des Bundesrathes an die Bundesversammlung, betreffend das eidgenössische Wappen",
+      "url": "https://www.amtsdruckschriften.bar.admin.ch/viewOrigDoc.do?id=10014584"
+    }
+  ],
+  "image": {
+    "alt": "Red shield with a white cross next to an open ledger.",
+    "model": "grok-imagine-image-2.0",
+    "aiGenerated": true,
+    "hero": {
+      "src": "/img/2026-12-12-federal-assembly-fixes-the-proportions-of-the-swiss-cross-1200.webp",
+      "width": 1200,
+      "height": 675
+    },
+    "thumb": {
+      "src": "/img/2026-12-12-federal-assembly-fixes-the-proportions-of-the-swiss-cross-480.webp",
+      "width": 480,
+      "height": 270
+    }
+  },
+  "publishedAt": "2026-12-12T03:51:59.542Z",
+  "model": "grok-4.7"
+}

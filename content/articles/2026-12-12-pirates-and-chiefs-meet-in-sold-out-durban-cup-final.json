@@ -1,0 +1,60 @@
+{
+  "id": "2026-12-12-pirates-and-chiefs-meet-in-sold-out-durban-cup-final",
+  "slug": "2026-12-12-pirates-and-chiefs-meet-in-sold-out-durban-cup-final",
+  "story": "Orlando Pirates and Kaizer Chiefs play the Carling Knockout Cup final at Moses Mabhida Stadium in Durban on Saturday.",
+  "topic": "Sport",
+  "place": "South Africa",
+  "title": "Pirates and Chiefs meet in sold-out Durban cup final",
+  "dek": "Orlando Pirates and Kaizer Chiefs play a sold-out Carling Knockout final in Durban after Johannesburg was booked and Cape Town talks stalled.",
+  "tags": [
+    "durban",
+    "orlando-pirates",
+    "kaizer-chiefs",
+    "soweto-derby"
+  ],
+  "body": "Orlando Pirates and Kaizer Chiefs play the Carling Knockout Cup final this afternoon at Moses Mabhida Stadium in Durban. Kick-off is 15:30 South African time, 14:30 in Switzerland. General tickets cost R150 and sold out within a few hours.\n\nThe ground was not the first choice. FNB Stadium, the derby’s usual home, is hosting a J Cole concert, so hip-hop got the bigger stage for a day. Cape Town was discussed, but the league and the stadium could not agree terms that have not been published. Acting chief executive Mato Madlala called Durban a no-brainer once Johannesburg fell away. Last year’s Nedbank Cup final, also between these clubs, passed there without serious trouble, she said.\n\n## Why the final is in Durban\n\nMadlala has been answering claims that the league favours the city. She works for the league, not for any municipality, and she will not stage a final where the league loses money. She weighs travel, beds, policing and what the clubs earn. About 60% of tickets were bought in KwaZulu-Natal. That shows where the card was used, she stressed, not where the buyer lives. Talks with Cape Town continue in private. She would not name the sticking points.\n\nShe asked for a calm afternoon. One side will lose, she said, and should take it on the chin. Presidents Dr Irvin Khoza and Dr Kaizer Motaung had given her that assurance. She also warned supporters not to take a betting loss out on people at home.\n\n## Favourites, with a caveat\n\nPirates are second and unbeaten in the league, on 28 points from 10 games. Mamelodi Sundowns lead on 32 from 12. Chiefs are fifth, on 17 from 11. In the cup, Pirates have not conceded, beating Milford 3-0, Sekhukhune United 1-0 and Stellenbosch 2-0. Chiefs beat TS Galaxy 3-0, Siwelele 2-1 and Sundowns 2-1 after extra time. The winners are in line for R6.85 million. Pirates are the holders. Chiefs last won this cup in 2010, 3-0 against the same opponents.\n\nHistory in finals runs the other way. Chiefs have won four of five PSL-era cup finals against Pirates, including a 2-1 Nedbank Cup win at this stadium in May 2025. Former Chiefs player Mandla Masango still expects a tight game. Chances are few in a derby, he said, and the noise can overwhelm anyone who is not ready. A Champions League winner he spoke to, Hlompho Kekana, still called the Soweto derby something else.\n\nThe score will matter beyond ninety minutes. Pirates coach Abdeslam Ouaddou is defending a trophy after several important players left. Chiefs coach Fernando Da Cruz, in the job since July, could use a cup while supporters make up their minds about him. For the rest of the country, the week has been a reminder that the biggest domestic final still depends on a free stadium, a city willing to sign, and a ticket people can afford. The table has a favourite. Masango is not so sure.",
+  "sources": [
+    {
+      "title": "PSL CEO Mato Madlala explains Durban’s selection as host city for Carling Knockout final",
+      "url": "https://ewn.co.za/2026/12/11/psl-ceo-mato-madlala-explains-durban-s-selection-as-host-city-for-carling-knockout-final"
+    },
+    {
+      "title": "Masango predicts tight Carling Knockout final at Moses Mabhida",
+      "url": "https://www.timeslive.co.za/sport/soccer/2026-12-11-masango-predicts-tight-carling-knockout-final-at-moses-mabhida/"
+    },
+    {
+      "title": "PSL CEO Madlala explains why Moses Mabhida Stadium keeps on getting cup finals",
+      "url": "https://www.sundaytimes.timeslive.co.za/sport/2026-12-11-psl-ceo-madlala-explains-why-moses-mabhida-stadium-keeps-on-getting-cup-finals/"
+    },
+    {
+      "title": "Chiefs and Pirates clash in mega Knockout Cup final",
+      "url": "https://www.dailymaverick.co.za/article/2026-12-11-chiefs-and-pirates-clash-in-mega-knockout-cup-final/"
+    },
+    {
+      "title": "Moses Mabhida to host Carling final between Chiefs and Pirates",
+      "url": "https://www.kaizerchiefs.com/news/moses-mabhida-to-host-carling-final-between-chiefs-an-pirates"
+    }
+  ],
+  "publishedAt": "2026-12-12T03:46:49.243Z",
+  "models": {
+    "find": "grok-4.7",
+    "write": "grok-4.7",
+    "draw": "grok-imagine-image-2.0",
+    "history": "grok-4.7"
+  },
+  "image": {
+    "alt": "Empty stadium seats with black, white and gold scarves.",
+    "model": "grok-imagine-image-2.0",
+    "aiGenerated": true,
+    "hero": {
+      "src": "/img/2026-12-12-pirates-and-chiefs-meet-in-sold-out-durban-cup-final-1200.webp",
+      "width": 1200,
+      "height": 675
+    },
+    "thumb": {
+      "src": "/img/2026-12-12-pirates-and-chiefs-meet-in-sold-out-durban-cup-final-480.webp",
+      "width": 480,
+      "height": 270
+    }
+  }
+}

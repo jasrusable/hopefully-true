@@ -1,0 +1,60 @@
+{
+  "id": "2026-12-12-lamola-says-meyer-s-us-offer-had-no-mandate",
+  "slug": "2026-12-12-lamola-says-meyer-s-us-offer-had-no-mandate",
+  "story": "Foreign Minister Ronald Lamola said South Africa’s ambassador to the United States, Roelf Meyer, had no mandate to offer Washington minerals concessions and liquefied natural gas purchases.",
+  "topic": "Politics",
+  "place": "South Africa",
+  "title": "Lamola says Meyer’s US offer had no mandate",
+  "dek": "Foreign Minister Ronald Lamola said ambassador Roelf Meyer’s offer of minerals access and US gas purchases had no formal mandate from Pretoria.",
+  "tags": [
+    "south-africa",
+    "united-states",
+    "trade",
+    "diplomacy"
+  ],
+  "body": "South Africa’s ambassador in Washington offered the United States easier access to key minerals and large purchases of American gas. His own minister says he had no authority to do it.\n\nThe Financial Times reported on Friday that it had seen a letter from Roelf Meyer to the White House, the State Department and other agencies. The letter claimed a “presidential mandate,” the paper said, and proposed an agreement called the Doral Accords, to be signed at next week’s G20 at the Trump National Doral resort in Miami. Foreign Minister Ronald Lamola told reporters in Pretoria the same day that no formal mandate exists. The ideas have not been processed in his department, and Meyer has undertaken to seek approval before going further.\n\n## What the letter is said to contain\n\nAbout R545 billion, or $31 billion, is the estimated value of American liquefied natural gas that South Africa might buy: up to three million tonnes a year for 20 years. It is not a price on the minerals, though some headlines have treated it that way. On metals, the letter is said to have offered Washington a right of first offer on exports of chrome, manganese, vanadium and platinum-group metals, a first chance to bid rather than a transfer of the mines. It also suggested easier access for American poultry and pork, which Washington has already raised with Pretoria, and a six-month delay to South Africa’s removal from the African Growth and Opportunity Act.\n\nThree people told the Financial Times the letter went out without sign-off from President Cyril Ramaphosa or from Lamola. Lamola did not confirm every line. Whether anyone encouraged Meyer informally is not known.\n\n## A deadline, and a red line\n\nLamola said he still has confidence in Meyer. Preferential access under Agoa ends on 1 January 2027, and South Africa has not been invited to the Miami summit on 14 and 15 December. Meyer, he said, is “doing all he can to find some kind of a solution to this difficult matter.” Any talks must be mutually beneficial, he said, and must not compromise sovereignty or the processing of minerals at home.\n\nGoods shipped under Agoa were worth about $1.7 billion in 2025, roughly a tenth of exports to the United States and about 1 percent of exports to the world. Most South African goods already enter the American market at ordinary tariffs. Cars, wine and some farm products would feel the loss. Unwrought platinum-group metals already enter the United States at a zero ordinary tariff, so they do not depend on Agoa.\n\nMeyer was sent to Washington this year after the United States expelled Ebrahim Rasool. The proposed Doral Accords, named for a golf resort the host owns, were meant to be signed at a summit South Africa has not been invited to. Lamola says the country will not be there. A real offer would have to come from the government that says this letter was never authorised.",
+  "sources": [
+    {
+      "title": "South African envoy pitches metals deal in bid for invitation to Trump’s G20",
+      "url": "https://www.ft.com/content/3fcd023e-6dfd-4b60-ba8b-7f2ea4b99f70"
+    },
+    {
+      "title": "South Africa says ambassador lacked mandate for reported US trade offer",
+      "url": "https://www.reuters.com/business/energy/south-africa-offers-us-minerals-deal-lng-buys-reset-ties-ft-reports-2026-12-11/"
+    },
+    {
+      "title": "Roelf Meyer had no mandate to offer US a trade package, says Ronald Lamola",
+      "url": "https://www.news24.com/politics/roelf-meyer-had-no-mandate-to-offer-us-a-trade-package-says-ronald-lamola-20261211/"
+    },
+    {
+      "title": "Roelf Meyer’s minerals proposal to the US awaits Pretoria’s approval",
+      "url": "https://www.businessday.co.za/news/2026-12-11-roelf-meyers-minerals-proposal-to-the-us-awaits-pretorias-approval/"
+    },
+    {
+      "title": "Government continues to engage the US on AGOA",
+      "url": "https://www.sanews.gov.za/south-africa/government-continues-engage-us-agoa"
+    }
+  ],
+  "publishedAt": "2026-12-12T03:43:03.941Z",
+  "models": {
+    "find": "grok-4.7",
+    "write": "grok-4.7",
+    "draw": "grok-imagine-image-2.0",
+    "history": "grok-4.7"
+  },
+  "image": {
+    "alt": "Envelope between ore and a model tanker, with two flags apart.",
+    "model": "grok-imagine-image-2.0",
+    "aiGenerated": true,
+    "hero": {
+      "src": "/img/2026-12-12-lamola-says-meyer-s-us-offer-had-no-mandate-1200.webp",
+      "width": 1200,
+      "height": 675
+    },
+    "thumb": {
+      "src": "/img/2026-12-12-lamola-says-meyer-s-us-offer-had-no-mandate-480.webp",
+      "width": 480,
+      "height": 270
+    }
+  }
+}

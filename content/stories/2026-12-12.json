@@ -1,0 +1,47 @@
+[
+  {
+    "story": "Foreign Minister Ronald Lamola said South Africa’s ambassador to the United States, Roelf Meyer, had no mandate to offer Washington minerals concessions and liquefied natural gas purchases.",
+    "topic": "Politics",
+    "place": "South Africa",
+    "sources": [
+      "https://www.reuters.com/business/energy/south-africa-offers-us-minerals-deal-lng-buys-reset-ties-ft-reports-2026-12-11/",
+      "https://www.news24.com/politics/roelf-meyer-had-no-mandate-to-offer-us-a-trade-package-says-ronald-lamola-20261211/"
+    ]
+  },
+  {
+    "story": "Orlando Pirates and Kaizer Chiefs play the Carling Knockout Cup final at Moses Mabhida Stadium in Durban on Saturday.",
+    "topic": "Sport",
+    "place": "South Africa",
+    "sources": [
+      "https://ewn.co.za/2026/12/11/psl-ceo-mato-madlala-explains-durban-s-selection-as-host-city-for-carling-knockout-final",
+      "https://www.timeslive.co.za/sport/soccer/2026-12-11-masango-predicts-tight-carling-knockout-final-at-moses-mabhida/"
+    ]
+  },
+  {
+    "story": "South Africa’s trade department and the Industrial Development Corporation approved a step that could let sugar firm Tongaat Hulett leave business rescue and protect thousands of jobs in KwaZulu-Natal.",
+    "topic": "Business",
+    "place": "South Africa",
+    "sources": [
+      "https://www.gov.za/news/media-statements/trade-industry-and-competition-and-industrial-development-corporation",
+      "https://sundayworld.co.za/business/government-moves-to-save-tongaat-hulett-and-protect-thousands-of-jobs/"
+    ]
+  },
+  {
+    "story": "Heavy snowfall has pushed the avalanche danger to level 4, the second-highest rating, across parts of the Swiss Alps from Graubünden to Grindelwald.",
+    "topic": "Environment",
+    "place": "Switzerland",
+    "sources": [
+      "https://www.20min.ch/story/winter-wetter-schneefall-hohe-lawinengefahr-schweiz-oesterreich-bayern-103683689",
+      "https://www.swissinfo.ch/eng/various/high-avalanche-risk-on-the-northern-alpine-ridge-from-valais-to-graub%c3%bcnden/92525667"
+    ]
+  },
+  {
+    "story": "The Swiss government is considering changes to how new medicines are priced, along with dozens of other measures, to protect its pharmaceutical industry from pressure by the United States.",
+    "topic": "Health",
+    "place": "Switzerland",
+    "sources": [
+      "https://www.reuters.com/legal/litigation/swiss-government-considers-drug-pricing-changes-protect-pharma-sector-2026-12-11/",
+      "https://www.blick.ch/politik/so-will-der-bundesrat-auf-trumps-pharma-offensive-reagieren/7lql2gj"
+    ]
+  }
+]

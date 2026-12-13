@@ -1,0 +1,56 @@
+{
+  "id": "2026-12-13-weather-service-warns-of-severe-thunderstorms-across-several-provinces",
+  "slug": "2026-12-13-weather-service-warns-of-severe-thunderstorms-across-several-provinces",
+  "story": "The South African Weather Service warned of severe thunderstorms, heavy rain, hail and possible flooding across several provinces, including Gauteng, KwaZulu-Natal and Mpumalanga.",
+  "topic": "Environment",
+  "place": "South Africa",
+  "title": "Weather service warns of severe thunderstorms across several provinces",
+  "dek": "The South African Weather Service warned of severe thunderstorms with heavy rain, hail and possible flooding in parts of Mpumalanga, Gauteng and other provinces.",
+  "tags": [
+    "south-africa",
+    "weather",
+    "mpumalanga",
+    "thunderstorms"
+  ],
+  "body": "The South African Weather Service has issued warnings for severe thunderstorms expected across parts of several provinces on Sunday. A yellow level 4 warning applies to the central parts of Mpumalanga, where flooding of roads, low-lying areas, bridges and settlements is possible, along with large amounts of small hail and damage from strong winds. A yellow level 2 warning covers Limpopo, Gauteng, north-western KwaZulu-Natal, the eastern Free State and North West, plus other parts of Mpumalanga, with more localised versions of the same risks.\n\n## Provincial details\n\nGauteng is expected to be hot in the extreme north and otherwise partly cloudy and warm, with scattered afternoon showers and thundershowers. Mpumalanga should see partly cloudy and warm conditions, with storms more widespread along the escarpment and eastern highveld. KwaZulu-Natal is forecast cloudy and cool to warm with scattered showers and thundershowers. Western Limpopo may turn very hot to extremely hot in places. These details come from the outlook issued on Saturday afternoon, and compilations of warnings still showed the Sunday alerts active early in the day. The higher alert for central Mpumalanga runs from midday until late evening.\n\n## Why the warnings matter\n\nYellow-level alerts indicate that minor impacts are possible. Summer storms in these provinces can still cause trouble quickly when heavy rain fills low-water bridges and low-lying roads. Crossing flooded bridges is a recurring risk in such weather. Hail can damage vehicles and roofs, and gusty winds may affect weaker buildings and power lines, with informal settlements often more exposed.\n\nPeople are advised not to drive or walk through floodwater, to seek solid shelter from hail and lightning, and to stay away from trees and tall objects. Storms often build in the afternoon, so checking the latest forecast before travel is wise. The weather service updates its warnings as conditions change. Published reports available on Sunday morning focused on the forecasts and warnings themselves rather than on confirmed major damage from these particular alerts. Separate thunderstorm warnings had been in place the day before, including for large parts of KwaZulu-Natal.\n\nAnyone with plans or family in the affected areas should follow the latest official updates from the weather service. The highveld has a habit of shifting from warm and partly cloudy to thunder and heavy rain within an hour, so a backup route usually helps.",
+  "sources": [
+    {
+      "title": "Thunderstorm warning for most parts of South Africa on Sunday",
+      "url": "https://www.citizen.co.za/news/south-africa/weather/weather-forecast-13-december-2026/"
+    },
+    {
+      "title": "SA Weather Service issues warning for severe thunderstorms across 5 provinces",
+      "url": "https://www.ewn.co.za/2026/12/12/sa-weather-service-issues-warning-for-severe-thunderstorms-across-5-provinces"
+    },
+    {
+      "title": "Regional Weather Forecast 2026-12-13 South African Provinces",
+      "url": "https://afriwx.co.za/provincial-regional-weather-forecast.php"
+    },
+    {
+      "title": "Weather Warnings South Africa – Current SAWS Warnings",
+      "url": "https://weathernow.co.za/warnings/"
+    }
+  ],
+  "publishedAt": "2026-12-13T03:41:06.359Z",
+  "models": {
+    "find": "grok-4.7",
+    "write": "grok-4.7",
+    "draw": "grok-imagine-image-2.0",
+    "history": "grok-4.7"
+  },
+  "image": {
+    "alt": "Storm clouds over hills and a low bridge",
+    "model": "grok-imagine-image-2.0",
+    "aiGenerated": true,
+    "hero": {
+      "src": "/img/2026-12-13-weather-service-warns-of-severe-thunderstorms-across-several-provinces-1200.webp",
+      "width": 1200,
+      "height": 675
+    },
+    "thumb": {
+      "src": "/img/2026-12-13-weather-service-warns-of-severe-thunderstorms-across-several-provinces-480.webp",
+      "width": 480,
+      "height": 270
+    }
+  }
+}

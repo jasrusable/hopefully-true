@@ -1,0 +1,60 @@
+{
+  "id": "2026-12-13-avalanche-danger-eases-but-off-piste-skiing-stays-risky",
+  "slug": "2026-12-13-avalanche-danger-eases-but-off-piste-skiing-stays-risky",
+  "story": "Avalanche authorities raised the danger to the second-highest level in large parts of the Swiss Alps after heavy snow, warning that skiing off the marked runs is very risky.",
+  "topic": "Environment",
+  "place": "Switzerland",
+  "title": "Avalanche danger eases, but off-piste skiing stays risky",
+  "dek": "Forecasters lowered a high avalanche warning in parts of the Swiss Alps, but a weak snowpack still makes skiing off marked runs dangerous.",
+  "tags": [
+    "switzerland",
+    "avalanches",
+    "alps",
+    "skiing"
+  ],
+  "body": "Heavy snow and a strong north-west wind pushed avalanche danger to level 4, the second-highest of five, across a wide band of the northern Swiss Alps on Saturday. The Saturday evening bulletin, the latest this article could confirm, lowered those regions to level 3, considerable, through Sunday afternoon. That is not an all-clear. One person can still release a slide, and some of those slides can be large.\n\nOn Saturday morning the level-4 zone lay above about 2,000 metres on all aspects, from the eastern Bernese Oberland through Engelberg, Uri and Glarus into northern Graubünden, including Davos, the Prättigau and parts of the Lower Engadine. The WSL Institute for Snow and Avalanche Research in Davos listed 27 regions there. Much of the rest of the Swiss Alps, including Grindelwald, Zermatt, Verbier and St Moritz, was at level 3. Some reports stretched the high-danger area as far as Grindelwald. The regional bulletin did not.\n\n## Snow that does not hold\n\nIn the hardest-hit regions, 50 to 80 centimetres of fresh and wind-drifted snow fell in three days onto a loose, poorly bonded old surface, especially on shady slopes. Surface hoar was buried in places. On very steep shady slopes above about 2,600 metres, a break can also start near the ground. Forecasters said a single tourer or freerider could trigger an avalanche easily, including from a distance. Whumping sounds and cracks are the warning signs. Saturday was the first sunny day after the storm, which is when the slopes look like a postcard and the snowpack has not agreed to the plan.\n\n## Next door, and why level 3 still bites\n\nParts of Austria and Bavaria were also at level 4 on Saturday, including areas of Tyrol, Vorarlberg and Salzburg, and the Alps around the Zugspitze. In Sölden, two young American brothers were buried off-piste and dug themselves out; one had a knee injury. In Lech, a 19-year-old freerider set off a slab that also caught a woman on an open run. Both were unhurt, and police opened a case. Other people caught in Tyrol and Salzburg were reported uninjured. No deaths in Switzerland from this snow appeared in the accounts checked here.\n\nMost fatal accidents happen at level 3, not 4, because more people are out and the danger is easier to underestimate. MeteoSwiss says about half of avalanche deaths occur under considerable danger. Higher on the scale means more places that can slide, and larger slides. A lower number is not a free pass.\n\nSunday brings more weather from the north-west: rain lower down, snow higher up, and wind that can build fresh slabs. The dry-snow danger was expected to ease only slowly. In Uri, the road between Meien and Färnigen has been closed since Thursday evening because of avalanche danger. Stay on open, marked runs, and read today’s bulletin. Yesterday’s red map is already out of date.",
+  "sources": [
+    {
+      "title": "High avalanche danger in Switzerland, Austria and southern Germany",
+      "url": "https://www.swissinfo.ch/eng/various/high-avalanche-danger-in-switzerland-austria-and-southern-germany/92531452"
+    },
+    {
+      "title": "Lawinengefahr in den Alpen: Sonne am Samstag, Neuschnee am Sonntag",
+      "url": "https://www.20min.ch/story/bund-warnt-vor-lawinen-traumwetter-doch-in-den-bergen-lauert-die-weisse-gefahr-103683742"
+    },
+    {
+      "title": "Swiss and Bavarian Alps: avalanche danger 4 of 5 on 12 December after heavy snow",
+      "url": "https://www.pick-a-ski.com/en/articles/swiss-alps-bavaria-avalanche-danger-4-weekend-12-13-december-2026"
+    },
+    {
+      "title": "Startseite - Naturgefahrenportal",
+      "url": "https://www.naturgefahren.ch/"
+    },
+    {
+      "title": "Danger levels avalanches",
+      "url": "https://www.meteoswiss.admin.ch/weather/hazards/explanation-of-the-danger-levels/avalanches.html"
+    }
+  ],
+  "publishedAt": "2026-12-13T03:45:02.004Z",
+  "models": {
+    "find": "grok-4.7",
+    "write": "grok-4.7",
+    "draw": "grok-imagine-image-2.0",
+    "history": "grok-4.7"
+  },
+  "image": {
+    "alt": "Avalanche warning marker beside an empty snowy slope.",
+    "model": "grok-imagine-image-2.0",
+    "aiGenerated": true,
+    "hero": {
+      "src": "/img/2026-12-13-avalanche-danger-eases-but-off-piste-skiing-stays-risky-1200.webp",
+      "width": 1200,
+      "height": 675
+    },
+    "thumb": {
+      "src": "/img/2026-12-13-avalanche-danger-eases-but-off-piste-skiing-stays-risky-480.webp",
+      "width": 480,
+      "height": 270
+    }
+  }
+}

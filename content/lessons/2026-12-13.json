@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-13-albert-schweitzer",
+  "slug": "2026-12-13-albert-schweitzer",
+  "date": "2026-12-13",
+  "name": "Albert Schweitzer",
+  "born": "1875",
+  "died": "1965",
+  "quote": "Ethics are responsibility without limit towards all that lives.",
+  "about": "Albert Schweitzer was born on 14 January 1875 in Kaysersberg, Alsace, then part of the German Empire and now in France. The son of a Lutheran pastor, he grew up in the village of Gunsbach. He studied theology and philosophy at the University of Strasbourg, became a minister, and gained a reputation as an organist and a scholar of Bach. At the age of thirty he began to study medicine so that he could work as a doctor in Africa. In 1913 he and his wife Hélène opened a hospital at Lambaréné on the Ogooué River in what is now Gabon. He returned there for most of the rest of his life, treating patients and writing, and he died at the hospital on 4 September 1965. He was awarded the Nobel Peace Prize in 1952.\n\nThe line comes from Civilization and Ethics, the second part of his Philosophy of Civilization, in the chapter where he sets out the ethic of reverence for life. He had been searching for a moral starting point that did not depend on one religious doctrine or on the belief that the world was steadily improving. In September 1915, while he was travelling slowly up the river and a herd of hippopotamuses passed in the sunset, the words “reverence for life” came to him. The sentence about responsibility without limit is one plain statement of what he took those words to require.\n\nIt means that moral concern has no edge drawn in advance. So far as a person’s power reaches, responsibility extends to every living thing that can be helped or harmed. It is not confined to members of one’s own community, or even to human beings. Schweitzer understood that the standard cannot be met in full. Life feeds on life, and a doctor, a farmer, or anyone who must choose will sometimes injure one being in order to protect another. What the line rules out is the habit of deciding first that certain lives simply do not enter the account. Any limit is set by what one can actually do, not by a theory that some beings fall outside consideration.\n\nHe kept the idea visible in small acts as well as in the running of the hospital. Accounts from Lambaréné describe him pausing to move a worm off a dry path or to help an insect out of a puddle. These were not ornaments. They were refusals to treat life as negligible. At the same time he maintained a working medical station in a hard climate, travelled to raise support, and wrote at length. He did not present the principle as an answer to every political question of the twentieth century. He presented it as a correction to any ethic that begins by leaving most of life out.\n\nA reader who follows what happens in South Africa, in Switzerland, and beyond can use the sentence as a quiet check. Before weighing which argument is sharper or which outcome is more convenient, it is possible to ask what an action does to the lives it touches and whether those lives were allowed any standing. The question does not replace careful judgement. It only declines to let judgement begin from indifference.",
+  "painting": "A wide tropical river at late afternoon, painted in the sober realist manner common among European landscape artists of the early twentieth century. Hippopotamuses cross the shallows beneath a low sun, while dense vegetation and rising birds fill the banks. The light is even, the forms unembellished. The scene recalls the stretch of the Ogooué where Schweitzer first named his ethic, and it holds the quiet abundance of life that his words ask us to meet with care rather than indifference.",
+  "source": "https://www.gutenberg.org/cache/epub/76061/pg76061-images.html",
+  "image": {
+    "alt": "Realist painting of a tropical river at late day with hippopotamuses and birds along green banks.",
+    "model": "grok-imagine-image-2.0",
+    "aiGenerated": true,
+    "hero": {
+      "src": "/img/2026-12-13-albert-schweitzer-1200.webp",
+      "width": 1200,
+      "height": 675
+    },
+    "thumb": {
+      "src": "/img/2026-12-13-albert-schweitzer-480.webp",
+      "width": 480,
+      "height": 270
+    }
+  },
+  "publishedAt": "2026-12-13T03:49:24.249Z",
+  "model": "grok-4.7"
+}

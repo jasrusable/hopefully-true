@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-13-prussia-severs-relations-with-switzerland-over-neuchatel",
+  "slug": "2026-12-13-prussia-severs-relations-with-switzerland-over-neuchatel",
+  "date": "2026-12-13",
+  "year": 1856,
+  "title": "Prussia severs relations with Switzerland over Neuchâtel",
+  "dek": "Prussia has broken diplomatic relations with Switzerland and ordered preparations to mobilise its army over the future of Neuchâtel.",
+  "body": "In Berlin today, the government of King Frederick William IV broke off diplomatic relations with the Swiss Confederation and ordered preparations for the mobilisation of the Prussian army on 1 January. The decision ends months of argument over the future of Neuchâtel.\n\nThe dispute reaches back to the Congress of Vienna. In 1815 the powers confirmed a double status for the territory: it would be a canton of the Swiss Confederation, and it would remain a hereditary principality of the Prussian king. That arrangement held until March 1848, when republicans in Neuchâtel overthrew the royalist authorities, proclaimed a republic and installed a democratic government. The king never accepted the loss. In 1852 the London Protocol again recognised his claim, with the understanding that he would not enforce it without the agreement of the other powers.\n\nThe quarrel turned sharp in September. On the night of 2 to 3 September, royalists seized Neuchâtel Castle in a bid to restore the king’s authority. The attempt failed within a day. Republican forces retook the castle and held some 500 royalists as prisoners. King Frederick William demanded their immediate release, citing the treaties of Vienna and London. The Swiss Federal Council answered that it would free them only if he renounced his rights over the canton. He refused. Mediation by France and Britain produced no settlement.\n\nToday’s rupture is the king’s reply. Whether it leads to war is not yet known. Emperor Napoleon III has taken an interest in the affair, and further talks remain possible. In Swiss towns the news is expected to stir calls for unity after the divisions of the Sonderbund War.\n\nThe crisis still matters because it asked a question that small states still face: whether a great power’s old claim can override a people’s choice of government. The settlement reached the following May, without war between Prussia and Switzerland, left Neuchâtel firmly inside the Confederation. It also showed that the larger powers of Europe could still pull two neighbours back from the edge of conflict.",
+  "sources": [
+    {
+      "title": "Neuchâtel Crisis",
+      "url": "https://en.wikipedia.org/wiki/Neuch%C3%A2tel_Crisis"
+    }
+  ],
+  "image": {
+    "alt": "A stone castle above a lake, with a sealed letter and an unused sword on a table.",
+    "model": "grok-imagine-image-2.0",
+    "aiGenerated": true,
+    "hero": {
+      "src": "/img/2026-12-13-prussia-severs-relations-with-switzerland-over-neuchatel-1200.webp",
+      "width": 1200,
+      "height": 675
+    },
+    "thumb": {
+      "src": "/img/2026-12-13-prussia-severs-relations-with-switzerland-over-neuchatel-480.webp",
+      "width": 480,
+      "height": 270
+    }
+  },
+  "publishedAt": "2026-12-13T03:46:59.934Z",
+  "model": "grok-4.7"
+}

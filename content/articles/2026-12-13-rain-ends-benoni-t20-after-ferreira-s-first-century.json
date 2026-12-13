@@ -1,0 +1,52 @@
+{
+  "id": "2026-12-13-rain-ends-benoni-t20-after-ferreira-s-first-century",
+  "slug": "2026-12-13-rain-ends-benoni-t20-after-ferreira-s-first-century",
+  "story": "Donovan Ferreira scored his first century for South Africa in a Twenty20 match against Bangladesh in Benoni, but rain ended the game before Bangladesh could bat.",
+  "topic": "Sport",
+  "place": "South Africa",
+  "title": "Rain ends Benoni T20 after Ferreira’s first century",
+  "dek": "Donovan Ferreira scored his first international century for South Africa in Benoni, but rain meant Bangladesh never batted and the match had no result.",
+  "tags": [
+    "south-africa",
+    "bangladesh",
+    "cricket",
+    "donovan-ferreira"
+  ],
+  "body": "Donovan Ferreira scored his first century for South Africa on Saturday night in Benoni, only for rain to end the game before Bangladesh could bat. The all-rounder made 100 not out from 50 balls, with seven fours and eight sixes, as the Proteas recovered to 215 for 4 in the second Twenty20 international. The match at Willowmoore Park was abandoned with no result.\n\n## From 42 for 4 to a record stand\n\nBangladesh won the toss and chose to field. They reduced South Africa to 42 for 4 by the end of the powerplay, with Nasum Ahmed taking two wickets and Mustafizur Rahman bowling Tristan Stubbs. Ferreira and Dewald Brevis then added 173 unbroken runs for the fifth wicket off 84 balls. The partnership is South Africa’s highest for that wicket in Twenty20 internationals and, according to the ESPNcricinfo report, the team’s second-highest of any kind in the format. Ferreira reached three figures off 49 balls in the final over. Brevis finished on 66 not out from 42 balls, including four fours and five sixes, after being dropped twice.\n\nFerreira said the innings showed more maturity than he had managed before. He started on two runs from 11 balls and focused only on the next delivery rather than the scoreboard. He felt ready to attack once Mustafizur came on with the wind in the 14th over. In his previous 17 Twenty20 internationals he had not reached fifty, and his best score had been 48. “Coming in in that situation, for me that was probably one of the best knocks I’ve played,” he said.\n\n## Rain, and what comes next\n\nLight rain began in the innings break and kept falling. Officials called the match off around 9.05pm local time after the ground remained under covers. A short break in the weather briefly raised hopes of a restart, but the rain returned. Because Bangladesh did not bat at all, the Duckworth-Lewis-Stern method could not produce a result.\n\nSouth Africa therefore stay 1-0 up in the three-match series after their seven-wicket win in Kimberley. They cannot lose the series from here, although a Bangladesh win in the last game would level the scores. That match is scheduled for this evening at SuperSport Park in Centurion. For a Proteas side that has already won the Test and one-day series on this tour, the washout is an irritation rather than a crisis. For Ferreira it is a landmark that the weather could not take away, even if it did take the chance of a result. Cricket, as ever, keeps a spare set of covers for exactly this kind of evening.",
+  "sources": [
+    {
+      "title": "‘One of the best knocks I’ve played’: Donovan Ferreira shows maturity with first international ton",
+      "url": "https://www.citizen.co.za/sport/cricket/donovan-ferreira-first-international-century-proteas/"
+    },
+    {
+      "title": "Rain plays spoilsport after Ferreira's epic ton",
+      "url": "https://www.cricbuzz.com/cricket-news/141253/rain-plays-spoilsport-in-south-africa-bangladesh-t20i-after-donovan-ferreira-epic-ton-cricbuzzcom"
+    },
+    {
+      "title": "Ferreira century drives South Africa in rain-wrecked second T20I",
+      "url": "https://www.cricinfo.com/series/bangladesh-in-south-africa-2026-27-1525637/south-africa-vs-bangladesh-2nd-t20i-1525668/match-report"
+    }
+  ],
+  "publishedAt": "2026-12-13T03:43:09.947Z",
+  "models": {
+    "find": "grok-4.7",
+    "write": "grok-4.7",
+    "draw": "grok-imagine-image-2.0",
+    "history": "grok-4.7"
+  },
+  "image": {
+    "alt": "Covered cricket pitch in the rain with a bat and ball on the grass.",
+    "model": "grok-imagine-image-2.0",
+    "aiGenerated": true,
+    "hero": {
+      "src": "/img/2026-12-13-rain-ends-benoni-t20-after-ferreira-s-first-century-1200.webp",
+      "width": 1200,
+      "height": 675
+    },
+    "thumb": {
+      "src": "/img/2026-12-13-rain-ends-benoni-t20-after-ferreira-s-first-century-480.webp",
+      "width": 480,
+      "height": 270
+    }
+  }
+}

@@ -1,0 +1,47 @@
+[
+  {
+    "story": "The South African Weather Service warned of severe thunderstorms, heavy rain, hail and possible flooding across several provinces, including Gauteng, KwaZulu-Natal and Mpumalanga.",
+    "topic": "Environment",
+    "place": "South Africa",
+    "sources": [
+      "https://www.ewn.co.za/2026/12/12/sa-weather-service-issues-warning-for-severe-thunderstorms-across-5-provinces",
+      "https://www.citizen.co.za/news/south-africa/weather/weather-forecast-13-december-2026/"
+    ]
+  },
+  {
+    "story": "Donovan Ferreira scored his first century for South Africa in a Twenty20 match against Bangladesh in Benoni, but rain ended the game before Bangladesh could bat.",
+    "topic": "Sport",
+    "place": "South Africa",
+    "sources": [
+      "https://www.citizen.co.za/sport/cricket/donovan-ferreira-first-international-century-proteas/",
+      "https://www.cricbuzz.com/cricket-news/141253/rain-plays-spoilsport-in-south-africa-bangladesh-t20i-after-donovan-ferreira-epic-ton-cricbuzzcom"
+    ]
+  },
+  {
+    "story": "Avalanche authorities raised the danger to the second-highest level in large parts of the Swiss Alps after heavy snow, warning that skiing off the marked runs is very risky.",
+    "topic": "Environment",
+    "place": "Switzerland",
+    "sources": [
+      "https://www.swissinfo.ch/eng/various/high-avalanche-danger-in-switzerland-austria-and-southern-germany/92531452",
+      "https://www.20min.ch/story/bund-warnt-vor-lawinen-traumwetter-doch-in-den-bergen-lauert-die-weisse-gefahr-103683742"
+    ]
+  },
+  {
+    "story": "Swiss skier Loïc Meillard took second place in the men’s giant slalom World Cup race at Val d’Isère, finishing just behind Brazil’s Lucas Pinheiro Braathen.",
+    "topic": "Sport",
+    "place": "Switzerland",
+    "sources": [
+      "https://www.rts.ch/sport/ski/2026/article/geant-de-val-d-isere-loic-meillard-2e-derriere-braathen-29446118.html",
+      "https://www.20min.ch/fr/story/ski-alpin-ma-fille-n-a-pas-vu-grand-chose-a-mon-podium-elle-dormait-103683988"
+    ]
+  },
+  {
+    "story": "The United Nations tourism body honoured the Swiss villages of Romainmôtier and Simplon as among the world’s best tourism villages for looking after local heritage and welcoming visitors sustainably.",
+    "topic": "Culture",
+    "place": "Switzerland",
+    "sources": [
+      "https://www.swissinfo.ch/eng/tourism-trends/swiss-villages-romainm%c3%b4tier-and-simplon-earn-un-tourism-honours/92531619",
+      "https://www.rts.ch/info/regions/2026/article/romainmotier-vd-et-simplon-vs-recompenses-par-onu-tourisme-29446059.html"
+    ]
+  }
+]

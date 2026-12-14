@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-14-leonhard-euler",
+  "slug": "2026-12-14-leonhard-euler",
+  "date": "2026-12-14",
+  "name": "Leonhard Euler",
+  "born": "1707",
+  "died": "1783",
+  "quote": "For since the fabric of the universe is most perfect, and is the work of a most wise Creator, nothing whatsoever takes place in the universe in which some relation of maximum and minimum does not appear.",
+  "about": "Leonhard Euler was born in Basel, Switzerland, on 15 April 1707, and died in St. Petersburg on 18 September 1783. The son of a pastor, he studied at the University of Basel and came under the guidance of the mathematician Johann Bernoulli. In 1727 he left for the new Academy of Sciences in St. Petersburg. He later spent twenty-five years at the Berlin Academy before returning to Russia in 1766.\n\nHe produced a steady stream of publications across number theory, analysis, mechanics, optics and astronomy. Soon after his return to St. Petersburg a cataract formed in his remaining eye, and he spent his last years in total blindness, yet continued to work by dictation.\n\nThe sentence comes from the opening of an appendix on elastic curves that he added in 1744 to his book on finding curves which possess a property of maximum or minimum, the first systematic treatise on the calculus of variations. That mathematics looks for the curves and paths which make a chosen quantity as large or as small as possible. Euler was calculating the shapes taken by bent rods and flexible lines, but he paused to note a wider pattern.\n\nBecause the fabric of the universe seemed to him most perfect, he held that nothing takes place in it without some relation of maximum or minimum appearing. Light follows the path that takes the least time. A chain hung between two points falls into the curve that places its centre of mass as low as it can go. An elastic beam bends into the form that stores the least energy under a given load. The same habit of thought appears in the principle of least action, which he set out in an appendix to the same book, and which remains a foundation of much of physics.\n\nHe observed that one can sometimes reach the same result by looking toward the final maximum or minimum when the direct causes are hard to see, and that the agreement of the two methods brings a particular satisfaction. The language of a wise Creator belongs to the eighteenth century and to Euler’s own faith. The mathematical observation does not depend on it. Again and again the physical world selects, among the possibilities open to it, an extreme value of something that can be measured. The tools he helped to build for finding those extremes are still in daily use.\n\nHis life moved between the small republic of Basel and the courts and academies of larger powers, between clear sight and years of blindness, between an immense output of work and the ordinary burdens of family and duty. Through it all he kept returning to the idea that the world is intelligible, and that part of its intelligibility lies in the quiet preference nature shows for paths and shapes that are, in a precise sense, the best available.",
+  "painting": "In the clear, orderly manner of mid-eighteenth-century views of the Swiss countryside, a river curves through green meadows toward blue mountains under a high sky. A small town with a slender church spire sits on the bank, roofs catching even light. Distances are carefully measured and nothing is overstated. The water has taken the gentlest bend the land permits, and the hills hold shapes that time and weight have already chosen. The scene suggests a world that settles, without fuss, into the forms that suit it best.",
+  "source": "https://en.wikiquote.org/wiki/Leonhard_Euler",
+  "image": {
+    "alt": "Eighteenth-century landscape of a calm river valley, small town and distant mountains.",
+    "model": "grok-imagine-image-2.0",
+    "aiGenerated": true,
+    "hero": {
+      "src": "/img/2026-12-14-leonhard-euler-1200.webp",
+      "width": 1200,
+      "height": 675
+    },
+    "thumb": {
+      "src": "/img/2026-12-14-leonhard-euler-480.webp",
+      "width": 480,
+      "height": 270
+    }
+  },
+  "publishedAt": "2026-12-14T03:50:16.386Z",
+  "model": "grok-4.7"
+}

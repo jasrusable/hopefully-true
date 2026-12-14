@@ -1,0 +1,56 @@
+{
+  "id": "2026-12-14-south-africa-absent-as-g20-leaders-gather-in-miami",
+  "slug": "2026-12-14-south-africa-absent-as-g20-leaders-gather-in-miami",
+  "story": "South Africa is absent from the G20 leaders’ summit opening in Miami after the United States left it off the guest list, and Foreign Minister Ronald Lamola has asked other members to question the exclusion.",
+  "topic": "Politics",
+  "place": "South Africa",
+  "title": "South Africa absent as G20 leaders gather in Miami",
+  "dek": "The United States did not invite South Africa, a founding member, to the G20 leaders’ summit in Miami, and Pretoria has asked others to question the exclusion.",
+  "tags": [
+    "south-africa",
+    "united-states",
+    "g20",
+    "diplomacy"
+  ],
+  "body": "The G20 leaders’ summit opens in Miami without South Africa. The United States, which holds the rotating presidency, left President Cyril Ramaphosa and other South African officials off the guest list for the meetings on 14 and 15 December at Trump National Doral.\n\nSouth Africa is a founding member and the only African country with its own seat. The African Union, a member since 2023, is attending, and Kenya and Nigeria have been invited as guests. Leaving a full member out of a leaders’ summit has little precedent in the group’s history.\n\nThe exclusion follows a year of sharp disagreement. Trump boycotted the Johannesburg summit in November 2025, the first held in Africa. He cited claims that South Africa is permitting a genocide against white farmers and discriminating against its white minority. South Africa calls those claims false, and independent reporting has described them as baseless. A further clash came when South Africa declined to hand the presidency to a junior US embassy official on grounds of protocol. The handover took place later at a government building. Trump then said South Africa would not be invited to Miami. Washington has also criticised Pretoria’s case against Israel at the International Court of Justice.\n\n## What Pretoria is saying\n\nForeign Minister Ronald Lamola asked other members on Friday to question the decision. He wondered whether a meeting held without one of the founding members can be described as properly constituted. South Africa will not submit papers this week, because it was not invited. It says the snub does not remove its membership. The G20 has no charter and no formal way to expel a country. A host controls access to its own events, but membership itself rests with the group.\n\nPretoria expects to sit down again under the United Kingdom’s presidency in 2027. British officials have said South Africa is a full member and will take part. German Chancellor Friedrich Merz has urged that South Africa be included, arguing that Africa belongs at the table. South Africa has not called on others to stay away.\n\nThe absence matters because the G20 works by consensus and claims to speak for most of the world economy. A host that can sideline a member over a bilateral quarrel sets a habit that later hosts might copy. South Africa used its own year in the chair to press for debt relief, a fairer energy shift and more processing of minerals where they are dug up. Those themes are quieter on an American agenda centred on regulation, energy supply and technology. For anyone following from Switzerland or elsewhere, the practical result is plain: the government is not in the room this week, even though its seat has not been taken away. The meetings are at a golf resort. The grass, one assumes, will be in better order than the guest list.",
+  "sources": [
+    {
+      "title": "Why the Trump administration has barred South Africa from the G20 summit in Florida",
+      "url": "https://www.pbs.org/newshour/world/why-the-trump-administration-has-barred-south-africa-from-the-g20-summit-in-florida"
+    },
+    {
+      "title": "Why Donald Trump is excluding South Africa from the G20 summit",
+      "url": "https://www.dw.com/en/why-donald-trump-is-excluding-south-africa-from-the-g20-summit/a-80190770"
+    },
+    {
+      "title": "Trump excludes South Africa from Miami G20 Summit",
+      "url": "https://www.capetownetc.com/news/trump-excludes-south-africa-from-miami-g20-summit/"
+    },
+    {
+      "title": "South Africa, Ukraine, UN: Who’s not on Trump’s G20 invite list?",
+      "url": "https://www.aljazeera.com/news/2026/12/8/south-africa-ukraine-un-whos-not-on-trumps-g20-invite-list"
+    }
+  ],
+  "publishedAt": "2026-12-14T03:42:12.721Z",
+  "models": {
+    "find": "grok-4.7",
+    "write": "grok-4.7",
+    "draw": "grok-imagine-image-2.0",
+    "history": "grok-4.7"
+  },
+  "image": {
+    "alt": "Empty chair at a conference table symbolising an absent country.",
+    "model": "grok-imagine-image-2.0",
+    "aiGenerated": true,
+    "hero": {
+      "src": "/img/2026-12-14-south-africa-absent-as-g20-leaders-gather-in-miami-1200.webp",
+      "width": 1200,
+      "height": 675
+    },
+    "thumb": {
+      "src": "/img/2026-12-14-south-africa-absent-as-g20-leaders-gather-in-miami-480.webp",
+      "width": 480,
+      "height": 270
+    }
+  }
+}

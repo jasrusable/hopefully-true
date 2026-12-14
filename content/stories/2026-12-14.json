@@ -1,0 +1,47 @@
+[
+  {
+    "story": "South Africa is absent from the G20 leaders’ summit opening in Miami after the United States left it off the guest list, and Foreign Minister Ronald Lamola has asked other members to question the exclusion.",
+    "topic": "Politics",
+    "place": "South Africa",
+    "sources": [
+      "https://www.capetownetc.com/news/trump-excludes-south-africa-from-miami-g20-summit/",
+      "https://www.dw.com/en/why-donald-trump-is-excluding-south-africa-from-the-g20-summit/a-80190770"
+    ]
+  },
+  {
+    "story": "Mamelodi Sundowns will face Paris Saint-Germain in the FIFA Intercontinental Cup final in Qatar after becoming the first African club to reach the final by beating Palmeiras on penalties.",
+    "topic": "Sport",
+    "place": "South Africa",
+    "sources": [
+      "https://www.aljazeera.com/sports/2026/12/13/mamelodi-sundowns-vs-psg-all-to-know-about-the-intercontinental-cup-final",
+      "https://www.espn.com/soccer/story/_/id/50763126/mamelodi-sundowns-palmeiras-intercontinental-cup-psg"
+    ]
+  },
+  {
+    "story": "A team of 20 athletes finished pulling a truck 1,671 kilometres from Centurion to Paarl over 41 days to support 20 charities.",
+    "topic": "Culture",
+    "place": "South Africa",
+    "sources": [
+      "https://iol.co.za/capeargus/news/2026-12-13-bigg-pull-team-completes-41-day-1-671km-truck-pull-in-paarl/",
+      "https://novanews.co.za/the-bigg-pull-power-team-completes-1-671km-journey-to-paarl/"
+    ]
+  },
+  {
+    "story": "Switzerland’s ice hockey team beat Finland 4-3 in overtime in Zurich after giving up a three-goal lead, finishing second in the Euro Hockey Tour.",
+    "topic": "Sport",
+    "place": "Switzerland",
+    "sources": [
+      "https://www.srf.ch/sport/eishockey/nationalmannschaft/euro-hockey-tour-in-zuerich-schweizer-verspielen-3-0-fuehrung-und-siegen-dann-doch-noch",
+      "https://www.blick.ch/sport/eishockey/nati/nati-verspielt-turniersieg-in-zuerich/h8vkyl9"
+    ]
+  },
+  {
+    "story": "Zurich’s city parliament voted to fit schools with air-conditioning by next summer and set aside 4.1 million francs after recent heatwaves.",
+    "topic": "Environment",
+    "place": "Switzerland",
+    "sources": [
+      "https://www.swissinfo.ch/eng/climate-adaptation/zurich-lawmakers-vote-for-air-conditioning-in-schools-from-2027/92534310",
+      "https://www.srf.ch/news/schweiz/budgetdebatte-im-parlament-zuercher-schulen-sollen-klimaanlagen-erhalten"
+    ]
+  }
+]

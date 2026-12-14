@@ -1,0 +1,60 @@
+{
+  "id": "2026-12-14-sundowns-reach-intercontinental-cup-final-against-psg",
+  "slug": "2026-12-14-sundowns-reach-intercontinental-cup-final-against-psg",
+  "story": "Mamelodi Sundowns will face Paris Saint-Germain in the FIFA Intercontinental Cup final in Qatar after becoming the first African club to reach the final by beating Palmeiras on penalties.",
+  "topic": "Sport",
+  "place": "South Africa",
+  "title": "Sundowns reach Intercontinental Cup final against PSG",
+  "dek": "South Africa’s Mamelodi Sundowns beat Palmeiras on penalties and will face Paris Saint-Germain in the FIFA Intercontinental Cup final in Qatar.",
+  "tags": [
+    "south-africa",
+    "qatar",
+    "football",
+    "psg"
+  ],
+  "body": "Mamelodi Sundowns will face Paris Saint-Germain in the FIFA Intercontinental Cup final after beating Palmeiras on penalties in Qatar. The African champions drew 0-0 with the Brazilian side after extra time on Saturday at Jassim Bin Hamad Stadium in Doha, then won the shoot-out 5-4. Ronwen Williams saved penalties from Gustavo Gómez and Felipe Anderson and was credited with seven saves in the 120 minutes. Marcelo Allende scored the kick that put Sundowns ahead. The win also brought the FIFA Challenger Cup.\n\nPalmeiras had the clearer chances, hit the woodwork twice and saw an early goal ruled out, but could not beat Williams. Their coach, Abel Ferreira, said the missed chances had no tidy explanation, even as he called it his best season at the club. Sundowns coach Miguel Cardoso said the match was fantastic and that he hoped the world would notice his team’s quality.\n\nThe result is a first for the continent in this competition. FIFA launched the Intercontinental Cup in 2024 as the yearly meeting of the six continental champions. Al Ahly and Pyramids, Africa’s representatives in 2024 and 2025, both went out in the Challenger Cup. Looking back to the older Club World Cup, Sundowns are the first African finalists since Raja Casablanca lost to Bayern Munich in 2013. TP Mazembe had reached the 2010 final. No African club has won the trophy, and no South African club had reached a final of this kind.\n\n## A bye for Europe\n\nThe Champions League winners go straight to the final. The others play a short knockout. Sundowns beat Al Ahli 2-1 in September to take the African-Asian-Pacific Cup. Palmeiras beat Toluca, then met them in Doha. The European bye is part of the rules, and it leaves PSG fresher. It does not shrink what Sundowns have just done.\n\nPSG are defending the title they won against Flamengo on penalties last year, after keeping the Champions League. They beat Paris FC 2-0 on Saturday. Luis Enrique has said the side is in great form. Reports from France say injured forwards Khvicha Kvaratskhelia and Désiré Doué have travelled for treatment in Doha but will not play.\n\n## Wednesday’s final\n\nKick-off is at 19:00 local time on 16 December at Ahmad Bin Ali Stadium in Al Rayyan, outside Doha. That is 17:00 in Switzerland and 18:00 in South Africa. Qatar is hosting the closing stages for a third year. Sundowns are underdogs, and a plain look at the squads says so. They have still removed the Asian and South American champions to get here. At home the club is called the Brazilians, for a yellow kit and a taste for quick football. On Saturday the name had a good night. Wednesday is a steeper test, and the result is not something anyone can honestly call yet.",
+  "sources": [
+    {
+      "title": "Mamelodi Sundowns vs PSG: All to know about the Intercontinental Cup final",
+      "url": "https://www.aljazeera.com/sports/2026/12/13/mamelodi-sundowns-vs-psg-all-to-know-about-the-intercontinental-cup-final"
+    },
+    {
+      "title": "Mamelodi Sundowns beat Palmeiras on penalties to set up PSG Intercontinental Cup final",
+      "url": "https://www.espn.com/soccer/story/_/id/50763126/mamelodi-sundowns-palmeiras-intercontinental-cup-psg"
+    },
+    {
+      "title": "Match schedule announced for FIFA Intercontinental Cup Qatar 2026",
+      "url": "https://www.fifa.com/en/tournaments/mens/intercontinentalcup/2026/articles/match-schedule-announced-qatar-2026"
+    },
+    {
+      "title": "Mamelodi Sundowns: 3 historic feats after Challenger Cup win",
+      "url": "https://www.afrik-foot.com/en-za/sundowns-3-fifa-historic-feats-achieved"
+    },
+    {
+      "title": "Thirteen years after Raja, Sundowns return Africa to the final",
+      "url": "https://sportnewsafrica.com/en/news/thirteen-years-after-raja-sundowns-take-africa-back-to-the-final/"
+    }
+  ],
+  "publishedAt": "2026-12-14T03:45:58.633Z",
+  "models": {
+    "find": "grok-4.7",
+    "write": "grok-4.7",
+    "draw": "grok-imagine-image-2.0",
+    "history": "grok-4.7"
+  },
+  "image": {
+    "alt": "Football on a pitch with a stadium outline and South African and French flags.",
+    "model": "grok-imagine-image-2.0",
+    "aiGenerated": true,
+    "hero": {
+      "src": "/img/2026-12-14-sundowns-reach-intercontinental-cup-final-against-psg-1200.webp",
+      "width": 1200,
+      "height": 675
+    },
+    "thumb": {
+      "src": "/img/2026-12-14-sundowns-reach-intercontinental-cup-final-against-psg-480.webp",
+      "width": 480,
+      "height": 270
+    }
+  }
+}

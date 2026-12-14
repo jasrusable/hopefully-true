@@ -1,0 +1,36 @@
+{
+  "id": "2026-12-14-norwegian-explorers-reach-the-south-pole",
+  "slug": "2026-12-14-norwegian-explorers-reach-the-south-pole",
+  "date": "2026-12-14",
+  "year": 1911,
+  "title": "Norwegian explorers reach the South Pole",
+  "dek": "Roald Amundsen and four companions reached the South Pole today and planted the Norwegian flag, the first people to do so.",
+  "body": "Five Norwegian explorers reached the geographic South Pole this afternoon, becoming the first people known to stand at the southernmost point on Earth.\n\nRoald Amundsen led the party. With him were Olav Bjaaland, Helmer Hanssen, Sverre Hassel and Oscar Wisting. They halted their dog sledges on the high, flat plateau and planted the Norwegian flag together. Amundsen named the plateau after King Haakon VII.\n\nThe men had set out from their winter base, Framheim, in the Bay of Whales on 20 October. Four sledges, each drawn by thirteen dogs, carried them across the Ross Ice Shelf and up onto the polar plateau. Depots of food and fuel, placed along the route earlier, supported the journey. Of the fifty-two dogs that left the base, seventeen remained when the party arrived.\n\nThe Pole itself has no landmark. The explorers began careful observations to confirm they had reached the exact point, skiing outward in different directions across the snow. They carried a small tent to leave behind, with letters for King Haakon and for the British expedition under Robert Falcon Scott, which is also seeking the Pole from a base farther west.\n\nAmundsen, already known for sailing the Northwest Passage, had first planned an Arctic drift. After claims that the North Pole had been reached in 1909, he redirected his ship Fram south, revealing the change only after leaving Madeira. His method relied on skis, dogs and meticulous preparation.\n\nThe party must still make the long return across the ice. Their arrival ends a race run in isolation, each side unaware of the other’s daily progress.\n\nIt still matters because the journey showed how preparation and hard-won polar skill can carry people to the edge of the map and bring them safely home. Scott’s party reached the same spot about five weeks later and did not survive the return. The contrast remains a sober lesson, while the Pole itself is now a place of continuous scientific work rather than a prize to be claimed.",
+  "sources": [
+    {
+      "title": "Fram III-ekspedisjonen",
+      "url": "https://snl.no/Fram_III-ekspedisjonen"
+    },
+    {
+      "title": "Roald Amundsen becomes first explorer to reach the South Pole",
+      "url": "https://www.history.com/this-day-in-history/december-14/amundsen-reaches-south-pole"
+    }
+  ],
+  "image": {
+    "alt": "Flag, sledges and a tent on a snowy plateau.",
+    "model": "grok-imagine-image-2.0",
+    "aiGenerated": true,
+    "hero": {
+      "src": "/img/2026-12-14-norwegian-explorers-reach-the-south-pole-1200.webp",
+      "width": 1200,
+      "height": 675
+    },
+    "thumb": {
+      "src": "/img/2026-12-14-norwegian-explorers-reach-the-south-pole-480.webp",
+      "width": 480,
+      "height": 270
+    }
+  },
+  "publishedAt": "2026-12-14T03:48:16.724Z",
+  "model": "grok-4.7"
+}

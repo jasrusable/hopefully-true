@@ -1,0 +1,47 @@
+[
+  {
+    "story": "South Africa’s health department said there is no cause for alarm over the new Covid-19 variant PJ.2.1, which current evidence shows does not cause more severe illness than other circulating strains.",
+    "topic": "Health",
+    "place": "South Africa",
+    "sources": [
+      "https://www.timeslive.co.za/news/south-africa/2026-12-14-no-cause-for-alarm-over-new-covid-19-variant-pj21-says-health-department/",
+      "https://www.sabcnews.com/sabcnews/no-cause-for-alarm-over-new-covid-19-variant-nhd/"
+    ]
+  },
+  {
+    "story": "The first phase of ticket sales for the 2027 Cricket World Cup opened for successful ballot applicants, covering matches that South Africa will co-host with Zimbabwe and Namibia.",
+    "topic": "Sport",
+    "place": "South Africa",
+    "sources": [
+      "https://www.icc-cricket.com/tournaments/icc-cricket-world-cup-2027/news/phase-1-of-ticket-sales-for-cwc-2027-opens-on-14-december",
+      "https://www.2oceansvibe.com/world/south-africa/cricket-world-cup-2027-ballot-ticket-sales-december-2026/"
+    ]
+  },
+  {
+    "story": "CapeNature declared the privately owned Sewejaarskop Nature Reserve near Bitterfontein, protecting 2,394 hectares of the Succulent Karoo while the Truter family keeps the land.",
+    "topic": "Environment",
+    "place": "South Africa",
+    "sources": [
+      "https://iol.co.za/capetimes/news/2026-12-13-western-cape-declares-2394-hectare-private-nature-reserve-near-bitterfontein/",
+      "https://www.2oceansvibe.com/environment-2/nature/sewejaarskop-bitterfontein-nature-reserve-december-2026/"
+    ]
+  },
+  {
+    "story": "Switzerland’s National Council approved the 2027 federal budget in a compromise vote, removing the risk that the country would start the year without an agreed budget.",
+    "topic": "Politics",
+    "place": "Switzerland",
+    "sources": [
+      "https://www.letemps.ch/suisse/plus-d-argent-pour-l-agriculture-et-l-armement-le-conseil-national-approuve-le-budget-2027",
+      "https://www.20min.ch/fr/story/parlement-le-national-a-fini-par-approuver-le-budget-2027-103685454"
+    ]
+  },
+  {
+    "story": "An international police operation in which Switzerland played a key role dismantled part of the Akira ransomware group’s infrastructure and led to an arrest in Romania on a Swiss warrant.",
+    "topic": "Technology",
+    "place": "Switzerland",
+    "sources": [
+      "https://www.admin.ch/en/newnsb/vnIhx6VzSTtZ",
+      "https://www.letemps.ch/en/cyber/hundreds-of-servers-belonging-to-the-akira-cybercriminal-group-seized-in-international-operation-following-swiss-warrant"
+    ]
+  }
+]

@@ -1,0 +1,60 @@
+{
+  "id": "2026-12-15-capenature-reports-a-nature-reserve-west-of-bitterfontein",
+  "slug": "2026-12-15-capenature-reports-a-nature-reserve-west-of-bitterfontein",
+  "story": "CapeNature declared the privately owned Sewejaarskop Nature Reserve near Bitterfontein, protecting 2,394 hectares of the Succulent Karoo while the Truter family keeps the land.",
+  "topic": "Environment",
+  "place": "South Africa",
+  "title": "CapeNature reports a nature reserve west of Bitterfontein",
+  "dek": "CapeNature says a 2,394-hectare Truter family farm is now Sewejaarskop Nature Reserve, though the final gazette notice was not found in open records.",
+  "tags": [
+    "western-cape",
+    "succulent-karoo",
+    "capenature",
+    "bitterfontein"
+  ],
+  "body": "CapeNature says a privately owned farm about 56 kilometres west of Bitterfontein has been declared Sewejaarskop Nature Reserve. The surveyed extent is 2,394.1394 hectares: Portion 8, known as Rooi Vlei, of Klein Kogel Fontein No. 148, in the Matzikama municipality, with its northern edge on the Northern Cape boundary. Johan and Louise-Anne Truter keep the title under a deed registered in 2012.\n\nThe legal declaration is a notice by the provincial minister, not a press release. A notice of intention was published in the Western Cape Provincial Gazette on 27 March 2026, with 60 days for objections. CapeNature now says the declaration is complete. An open copy of the final notice could not be found for this article, so the exact date is not confirmed here.\n\nThe arrangement is voluntary. Since 2003, CapeNature’s Biodiversity Stewardship Programme has let landowners protect land without selling it. In general the status attaches to the property, so it is meant to survive a sale, and commercial mining is restricted. The Truters’ contract has not been published.\n\n## Lost to De Beers, then bought back\n\nCapeNature’s account, repeated in this week’s news, is that Gert Truter bought the farm around 1920. Hardship later forced a sale to De Beers, though the family kept grazing rights. They left in 1989, when De Beers farmed it briefly, returned as tenants in 2002, and bought it back in 2011. The 2012 deed fits that date. That history has not been checked against company records.\n\n## Why the paperwork matters\n\nThe Succulent Karoo is unusually rich for a dry region. The Critical Ecosystem Partnership Fund records more than 6,350 vascular plant species there, nearly 2,440 found nowhere else, many limited to tiny patches of ground. CapeNature says its assessment found the farm eligible because it holds significant natural features that need long-term protection. No species list has been published, so it is not yet possible to name what the reserve secures.\n\nGrazing covers most of the hotspot and mining has altered parts of it. Authorities in the Western Cape have reported seizing more than 2.5 million illegally harvested plants since 2018. Nothing public says this farm has been targeted. A declaration does not put a ranger on the fence. It does make conservation the main use of the land.\n\nCapeNature says management will focus on endemic species, their habitats and clearing invasive plants, and will also support research, outdoor recreation and nearby communities. Whether the public can visit is not stated. Bitterfontein is a small village on the N7, named for a spring you would not put in a glass. Fifty-six kilometres west of that, a reserve can be real and still easy to miss.\n\nActing chief executive Mbulelo Jacobs said the step shows what is possible when landowners work with CapeNature. South Africa has committed to the global target of protecting 30 percent of land and sea by 2030. Most of the Western Cape’s biodiversity sits on private land. About 24 square kilometres will not close that gap. It is one voluntary piece of a larger task.",
+  "sources": [
+    {
+      "title": "New nature reserve secures over 2 394 hectares of Succulent Karoo near Bitterfontein",
+      "url": "https://www.capenature.co.za/news/2026/new-nature-reserve-secures-over-2-394-hectares-of-succulent-karoo-near-bitterfontein"
+    },
+    {
+      "title": "Notice of intention to declare Sewejaarskop Nature Reserve",
+      "url": "https://www.capenature.co.za/uploads/files/Gazette-Notice-Sewejaarskop.pdf"
+    },
+    {
+      "title": "Department of Environmental Affairs and Development Planning: Notice of Intention to Declare Sewejaarskop Nature Reserve",
+      "url": "https://discover.sabinet.co.za/document/14314223"
+    },
+    {
+      "title": "Western Cape declares 2,394-hectare private nature reserve near Bitterfontein",
+      "url": "https://iol.co.za/capetimes/news/2026-12-13-western-cape-declares-2394-hectare-private-nature-reserve-near-bitterfontein/"
+    },
+    {
+      "title": "Karoo Family’s 2 394-Hectare Farm Becomes A Private Nature Reserve",
+      "url": "https://www.2oceansvibe.com/environment-2/nature/sewejaarskop-bitterfontein-nature-reserve-december-2026/"
+    }
+  ],
+  "publishedAt": "2026-12-15T03:49:15.489Z",
+  "models": {
+    "find": "grok-4.7",
+    "write": "grok-4.7",
+    "draw": "grok-imagine-image-2.0",
+    "history": "grok-4.7"
+  },
+  "image": {
+    "alt": "Dry Karoo scrub, quartz gravel and a fence under a pale sky.",
+    "model": "grok-imagine-image-2.0",
+    "aiGenerated": true,
+    "hero": {
+      "src": "/img/2026-12-15-capenature-reports-a-nature-reserve-west-of-bitterfontein-1200.webp",
+      "width": 1200,
+      "height": 675
+    },
+    "thumb": {
+      "src": "/img/2026-12-15-capenature-reports-a-nature-reserve-west-of-bitterfontein-480.webp",
+      "width": 480,
+      "height": 270
+    }
+  }
+}

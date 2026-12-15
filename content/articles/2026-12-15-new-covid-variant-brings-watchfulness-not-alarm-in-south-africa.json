@@ -1,0 +1,60 @@
+{
+  "id": "2026-12-15-new-covid-variant-brings-watchfulness-not-alarm-in-south-africa",
+  "slug": "2026-12-15-new-covid-variant-brings-watchfulness-not-alarm-in-south-africa",
+  "story": "South Africa’s health department said there is no cause for alarm over the new Covid-19 variant PJ.2.1, which current evidence shows does not cause more severe illness than other circulating strains.",
+  "topic": "Health",
+  "place": "South Africa",
+  "title": "New Covid variant brings watchfulness, not alarm, in South Africa",
+  "dek": "Health officials say PJ.2.1 does not appear more severe than other strains, though the evidence is still thin and detections have risen since November.",
+  "tags": [
+    "south-africa",
+    "covid-19",
+    "health",
+    "who"
+  ],
+  "body": "South Africa’s health department says there is no cause for alarm over PJ.2.1, a new Covid-19 variant found in local samples. Spokesperson Foster Mohale said current evidence does not show more severe illness, or a greater public health risk, than other strains already circulating. The department and the National Institute for Communicable Diseases are monitoring it after media reports and public questions, and have asked people to stay calm and stick to basic precautions.\n\nPJ.2.1 descends from the Omicron JN.1 family. The World Health Organization named it a variant under monitoring on 19 November 2026, its lowest category. It was first found in Canada in May and, by 4 December, in 24 countries, with the most detections in Canada and the United States.\n\n## Thin data, familiar advice\n\nIts share of global sequences rose from 1% in mid-August to 11.6% by early October, according to the WHO’s November assessment. South Africa first detected it in September. By 9 December, 13 sequences had reached the GISAID database. That is not a case count: testing is limited, and few samples are sequenced.\n\nCovid detections in the NICD’s sentinel sites have risen since early November. Of 43 positive specimens collected between epidemiological weeks 40 and 47, 32 were sequenced. PJ.2.1 made up 41%, and BA.3.2 descendants 31%. Those figures cover a small set of samples, not the country.\n\nLab studies show stronger binding to the ACE2 receptor than some current strains, which may help it grow, without proving easier person-to-person spread. They do not show substantial extra immune escape. Blood from people given recent LP.8.1- and XFG-adapted vaccines neutralised it in the laboratory. The WHO called the added global risk low, with low confidence, because there are still no comparative studies of how sick people get.\n\nProfessor Tulio de Oliveira sees no large wave and no rise in serious illness. NICD scientist Dr Nicole Wolter has said new lineages are routine and that this one does not look more severe. Symptoms so far are ordinary: fever, cough, sore throat and a runny nose.\n\nThe NICD expects existing vaccines to protect against severe PJ.2.1 illness. Wolter has said Covid vaccines are not currently available in South Africa, publicly or privately. Where updated doses are still offered, laboratory work suggests they can neutralise this variant. That is not the same as a local study of how well they work.\n\nThe advice, after years of new letter combinations, is still the old one. Wash hands, cover coughs, stay home when ill, and keep distance from older people and anyone with underlying conditions. Higher-risk people should seek care early if they worsen, and officials have asked the public not to spread unverified claims.\n\nThe department will keep watching spread, severity and hospital trends, and says it will update people as evidence arrives. The WHO wants better growth estimates and real comparisons of hospitalisation and death. Until those exist, no cause for alarm is the fair reading, not a promise that the picture will stay still.",
+  "sources": [
+    {
+      "title": "An update on the latest SARS-CoV-2 variant under monitoring – PJ.2.1",
+      "url": "https://www.nicd.ac.za/an-update-on-the-latest-sars-cov-2-variant-under-monitoring-pj-2-1/"
+    },
+    {
+      "title": "No cause for alarm over new Covid-19 variant PJ.2.1, says health department",
+      "url": "https://www.timeslive.co.za/news/south-africa/2026-12-14-no-cause-for-alarm-over-new-covid-19-variant-pj21-says-health-department/"
+    },
+    {
+      "title": "WHO TAG-VE Risk Evaluation for SARS-CoV-2 Variant Under Monitoring: PJ.2.1",
+      "url": "https://cdn.who.int/media/docs/default-source/documents/epp/tracking-sars-cov-2/19112026_pj.2.1_initial_risk_evaluation.pdf"
+    },
+    {
+      "title": "No major Covid-19 wave expected from new PJ.2.1 variant in South Africa, expert says",
+      "url": "https://iol.co.za/capetimes/news/2026-12-10-no-major-covid-19-wave-expected-from-new-pj21-variant-in-south-africa-expert-says/"
+    },
+    {
+      "title": "New COVID-19 variant in SA: Should you be worried?",
+      "url": "https://www.thesouthafrican.com/news/new-covid-19-variant-in-sa-should-you-be-worried/"
+    }
+  ],
+  "publishedAt": "2026-12-15T03:42:49.527Z",
+  "models": {
+    "find": "grok-4.7",
+    "write": "grok-4.7",
+    "draw": "grok-imagine-image-2.0",
+    "history": "grok-4.7"
+  },
+  "image": {
+    "alt": "Notebook, hand sanitiser and a virus sketch on a sunlit table.",
+    "model": "grok-imagine-image-2.0",
+    "aiGenerated": true,
+    "hero": {
+      "src": "/img/2026-12-15-new-covid-variant-brings-watchfulness-not-alarm-in-south-africa-1200.webp",
+      "width": 1200,
+      "height": 675
+    },
+    "thumb": {
+      "src": "/img/2026-12-15-new-covid-variant-brings-watchfulness-not-alarm-in-south-africa-480.webp",
+      "width": 480,
+      "height": 270
+    }
+  }
+}

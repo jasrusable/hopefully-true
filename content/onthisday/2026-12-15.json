@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-15-soviet-probe-lands-on-venus-and-sends-data",
+  "slug": "2026-12-15-soviet-probe-lands-on-venus-and-sends-data",
+  "date": "2026-12-15",
+  "year": 1970,
+  "title": "Soviet probe lands on Venus and sends data",
+  "dek": "Venera 7 became the first spacecraft to soft-land on another planet and transmit measurements from the surface of Venus.",
+  "body": "A Soviet spacecraft reached the surface of Venus today and returned the first measurements ever sent from the ground of another planet.\n\nVenera 7 had left the Baikonur Cosmodrome on 17 August. After nearly four months in space it entered the planet’s dense atmosphere this morning. The lander, a hardened sphere made by the Lavochkin bureau, stayed attached to its carrier long enough for the bus to chill the instruments. A parachute then opened at about 60 kilometres. Readings taken on the way down showed an atmosphere that was 97 percent carbon dioxide.\n\nThe parachute began to fail. The probe fell faster than planned and struck the surface at roughly 60 kilometres an hour at 05:37 Universal Time, on the night side near 5 degrees south. The radio seemed to fall silent on impact, yet the ground tapes kept running. Examination of those recordings later revealed a very weak signal that continued for about 23 minutes. The craft had apparently tipped onto its side, so its antenna pointed poorly toward Earth, but it still transmitted.\n\nThe temperature it reported was 475 degrees Celsius, with an uncertainty of 20 degrees. From that figure and earlier atmospheric models, the surface pressure was calculated at about 90 times the pressure at sea level on Earth. The sudden halt on impact indicated solid ground with little loose dust. Liquid water could not exist under those conditions.\n\nEarlier Venera probes had been crushed high above the surface. This one, built with a wide margin for unknown extremes, survived long enough to speak.\n\nThose first numbers still matter because they turned a cloud-hidden world into a measured place, showed how a thick carbon-dioxide atmosphere can trap heat, and proved that a careful machine can answer questions no telescope can reach.",
+  "sources": [
+    {
+      "title": "Venera 7 - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Venera_7"
+    }
+  ],
+  "image": {
+    "alt": "A round probe on a rocky plain under heavy clouds.",
+    "model": "grok-imagine-image-2.0",
+    "aiGenerated": true,
+    "hero": {
+      "src": "/img/2026-12-15-soviet-probe-lands-on-venus-and-sends-data-1200.webp",
+      "width": 1200,
+      "height": 675
+    },
+    "thumb": {
+      "src": "/img/2026-12-15-soviet-probe-lands-on-venus-and-sends-data-480.webp",
+      "width": 480,
+      "height": 270
+    }
+  },
+  "publishedAt": "2026-12-15T03:51:05.303Z",
+  "model": "grok-4.7"
+}

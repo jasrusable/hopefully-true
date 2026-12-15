@@ -1,0 +1,60 @@
+{
+  "id": "2026-12-16-fuel-costs-lift-south-african-inflation-to-5-4-percent",
+  "slug": "2026-12-16-fuel-costs-lift-south-african-inflation-to-5-4-percent",
+  "story": "South Africa’s annual inflation rate rose to 5.4 percent in November, its highest level since February 2024, driven mainly by higher transport and fuel costs.",
+  "topic": "Business",
+  "place": "South Africa",
+  "title": "Fuel costs lift South African inflation to 5.4 percent",
+  "dek": "Annual inflation rose to 5.4 percent in November, the highest since February 2024, as transport and fuel prices stayed far above last year’s levels.",
+  "tags": [
+    "south-africa",
+    "inflation",
+    "fuel",
+    "reserve-bank"
+  ],
+  "body": "South Africa’s annual consumer inflation rate rose to 5.4 percent in November, Statistics South Africa reported on Tuesday. The rate was 5.2 percent in October and is now the highest since February 2024, when it stood at 5.6 percent. Prices rose only 0.1 percent from October to November, a much smaller monthly increase than the 0.7 percent recorded the month before. The outcome matched economists’ forecasts.\n\nTransport did most of the work. Prices in the category were 15.6 percent higher than a year earlier and contributed 2.1 percentage points to the headline rate. Fuel prices fell 0.6 percent in the month, yet they were still 45.2 percent higher than in November 2025. That is the fastest annual fuel inflation in 52 months. Petrol was up 43.2 percent on the year and diesel 57.5 percent. Long-distance bus fares also jumped 11.9 percent in the month, a seasonal rise that often appears before the holidays.\n\nSouth Africa imports most of its petrol and diesel. A conflict involving Iran that began in late February has kept global oil and refining costs high, and those costs reach the pump quickly. Temporary cuts to the general fuel levy have softened some monthly increases, but the year-on-year comparison remains steep because prices twelve months ago were much lower.\n\nHousing and utilities rose 5.3 percent and added 1.3 percentage points. Insurance and financial services rose by the same 5.3 percent and contributed 0.6 of a percentage point. Goods inflation quickened to 5.7 percent, while services edged up to 5.1 percent. Core inflation, which excludes food, fuel and energy, rose to 4.3 percent from 4.2 percent.\n\nFood was the quieter part of the story. Inflation for food and non-alcoholic beverages slowed to 1.3 percent. Cereal products were 0.8 percent cheaper than a year earlier, their tenth straight month of falling prices. A 2.5 kilogram bag of maize meal averaged R39.09, down from R42.16. Meat prices were 0.1 percent lower on the year. Processed food was also slightly cheaper. Vegetables cost more, but the large staple categories kept the overall food rate low.\n\n## The target and the next rate decision\n\nThe Reserve Bank now targets inflation of 3 percent, inside a tolerance band of 2 to 4 percent. The formal target was lowered from the old 3 to 6 percent range in November 2025. Inflation has been above 3 percent since around March, mainly because of the energy shock. In November the Monetary Policy Committee left the repo rate at 7.25 percent. Four members preferred no change and three favoured a small increase. The bank has said it will raise rates if higher prices begin to settle into expectations.\n\nEconomists disagree on the path from here. Some argue the still-elevated headline rate and the risk of wider price pressure support a quarter-point hike in January. Others expect November to mark the peak and see scope for cuts later in 2027 if oil prices ease. After the data, markets slightly reduced the implied chance of a January increase, though a hike is still viewed as more likely than not. Longer-term inflation expectations, which guide policy more than one month’s print, eased a little.\n\n## A December cut that has not yet shown up\n\nA sizeable fuel-price reduction took effect on 2 December. Inland petrol 95 fell by R3.52 a litre, to R26.72 in Gauteng. That change is absent from the November index, but it should lower the December inflation rate. Several economists had already expected a reading nearer 5 percent or a bit below once the cut is included. If oil prices continue to soften, transport pressure could fade further into 2027.\n\nFor households the split is clear. Filling a tank or travelling still costs far more than it did a year ago, while many grocery staples do not. The Reserve Bank’s next decision is due on 28 January. The open question is whether the fuel shock stays mostly at the pump or starts to show up more widely in other prices.",
+  "sources": [
+    {
+      "title": "South Africa's consumer inflation accelerates to 5.4% in November",
+      "url": "https://www.reuters.com/world/africa/south-africas-consumer-inflation-accelerates-54-november-2026-12-15/"
+    },
+    {
+      "title": "Inflation hits its highest point in almost three years",
+      "url": "https://businesstech.co.za/news/lifestyle/888863/inflation-hits-its-highest-point-in-almost-three-years/"
+    },
+    {
+      "title": "Consumer Price Index, November 2026",
+      "url": "https://www.statssa.gov.za/publications/P0141/P0141November2026.pdf"
+    },
+    {
+      "title": "South Africa's inflation quickens; economists divided on rate outlook",
+      "url": "https://www.reuters.com/world/africa/south-africas-consumer-inflation-accelerates-54-november-2026-12-15/"
+    },
+    {
+      "title": "Minister Gwede Mantashe announces adjustment of fuel prices effective from 2 December 2026",
+      "url": "https://www.gov.za/news/media-statements/minister-gwede-mantashe-announces-adjustment-fuel-prices-effective-2-1"
+    }
+  ],
+  "publishedAt": "2026-12-15T23:51:36.902Z",
+  "models": {
+    "find": "grok-4.7",
+    "write": "grok-4.7",
+    "draw": "grok-imagine-image-2.0",
+    "history": "grok-4.7"
+  },
+  "image": {
+    "alt": "Petrol pump and a basket of basic groceries beside a quiet road.",
+    "model": "grok-imagine-image-2.0",
+    "aiGenerated": true,
+    "hero": {
+      "src": "/img/2026-12-16-fuel-costs-lift-south-african-inflation-to-5-4-percent-1200.webp",
+      "width": 1200,
+      "height": 675
+    },
+    "thumb": {
+      "src": "/img/2026-12-16-fuel-costs-lift-south-african-inflation-to-5-4-percent-480.webp",
+      "width": 480,
+      "height": 270
+    }
+  }
+}

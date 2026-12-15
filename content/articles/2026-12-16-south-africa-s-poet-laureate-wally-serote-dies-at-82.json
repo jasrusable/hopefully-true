@@ -1,0 +1,60 @@
+{
+  "id": "2026-12-16-south-africa-s-poet-laureate-wally-serote-dies-at-82",
+  "slug": "2026-12-16-south-africa-s-poet-laureate-wally-serote-dies-at-82",
+  "story": "South Africa’s national poet laureate and anti-apartheid writer Mongane Wally Serote died in hospital at the age of 82 after a short illness.",
+  "topic": "Culture",
+  "place": "South Africa",
+  "title": "South Africa's poet laureate Wally Serote dies at 82",
+  "dek": "Mongane Wally Serote, South Africa’s national poet laureate and an anti-apartheid writer, has died in hospital at 82 after a short illness.",
+  "tags": [
+    "south-africa",
+    "literature",
+    "wally-serote",
+    "apartheid"
+  ],
+  "body": "Mongane Wally Serote, South Africa’s national poet laureate, died on Tuesday, 15 December 2026, at the age of 82. The African National Congress said he passed away peacefully that morning, while local broadcaster Newzroom Afrika reported that he died in hospital after a short illness. No public statement has named the illness, and funeral plans had not been announced by Wednesday.\n\nSerote was born on 8 May 1944 in Sophiatown, Johannesburg, and grew up in Alexandra. He later attended Morris Isaacson High School in Soweto. He joined the ANC young and became involved with the Black Consciousness Movement. In 1969 the apartheid state held him for nine months in solitary confinement under the Terrorism Act, then released him without charge.\n\n## A cry that travelled\n\nHis first collection, *Yakhal’inkomo*, came out in 1972 and won the Ingrid Jonker Poetry Prize. The Zulu title means, roughly, the cry of the cattle, hardly a name built for the bestseller lists. It became one of the books that let a generation name what was being done to them, and it placed him among the Soweto poets.\n\nA Fulbright scholarship took him to Columbia University, where he completed a master of fine arts degree in 1979, but he was denied entry when he tried to return and went into exile. In Botswana he helped establish the Medu Art Ensemble, and the ANC says that in those years he also served in its armed wing, Umkhonto we Sizwe, and worked to organise artists against apartheid. He later worked for the ANC in London and returned home in 1990, after the party was unbanned.\n\nIn the new democracy he led the ANC’s arts and culture department and sat in the first democratic Parliament, including on the Constitutional Assembly that adopted the Constitution in 1996. He chaired parliamentary committees on arts and culture and, as chief executive of the Freedom Park Trust, oversaw the building of Freedom Park in Pretoria. In 2018 he was inaugurated as the country’s third national poet laureate. Among his honours were the Noma Award, the Pablo Neruda Award, the Order of Ikhamanga in Silver and the Struga Golden Wreath, which the arts minister said had gone to only one other African poet before him, Léopold Sédar Senghor.\n\n## Why the shelf still matters\n\nSerote’s poems and novels are a record of how apartheid felt from inside Alexandra and Soweto. *To Every Birth Its Blood* and *Third World Express* sit beside the early work. For someone following the country from Switzerland, that shelf is still a clearer way into the history than most official speeches. He spent later decades arguing that culture is how a nation remembers itself, and that freedom was also a fight over whose stories would be heard.\n\nTributes came from the ANC, from Parliament’s presiding officers and from Sport, Arts and Culture Minister Gayton McKenzie, who asked that the work be kept available to young people rather than praised only once he was gone. Parliament’s statement named his wife, Dr Kensani Serote, and their children. Little else is public yet.",
+  "sources": [
+    {
+      "title": "South Africa's poet laureate Wally Serote dies aged 82",
+      "url": "https://www.bbc.co.uk/news/articles/cq8j4z9w13myo"
+    },
+    {
+      "title": "McKenzie mourns literary icon Wally Serote",
+      "url": "https://www.sanews.gov.za/south-africa/mckenzie-mourns-literary-icon-wally-serote"
+    },
+    {
+      "title": "ANC mourns the passing of liberation stalwart Dr Mongane Wally Serote",
+      "url": "https://www.politicsweb.co.za/news/anc-mourns-the-passing-of-liberation-stalwart-dr-mongane-wally-serote"
+    },
+    {
+      "title": "Parliament pays tribute to poet laureate Mongane Wally Serote following his death",
+      "url": "https://www.southafricandaily.co.za/news/parliament-pays-tribute-to-poet-laureate-mongane-wally-serote-following-his-death"
+    },
+    {
+      "title": "Mongane Wally Serote",
+      "url": "https://en.wikipedia.org/wiki/Mongane_Serote"
+    }
+  ],
+  "publishedAt": "2026-12-15T23:50:33.784Z",
+  "models": {
+    "find": "grok-4.7",
+    "write": "grok-4.7",
+    "draw": "grok-imagine-image-2.0",
+    "history": "grok-4.7"
+  },
+  "image": {
+    "alt": "An open notebook, a pen and a small stack of books on a desk.",
+    "model": "grok-imagine-image-2.0",
+    "aiGenerated": true,
+    "hero": {
+      "src": "/img/2026-12-16-south-africa-s-poet-laureate-wally-serote-dies-at-82-1200.webp",
+      "width": 1200,
+      "height": 675
+    },
+    "thumb": {
+      "src": "/img/2026-12-16-south-africa-s-poet-laureate-wally-serote-dies-at-82-480.webp",
+      "width": 480,
+      "height": 270
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "2026-12-16-portuguese-ships-sail-beyond-the-last-known-african-coast",
+  "slug": "2026-12-16-portuguese-ships-sail-beyond-the-last-known-african-coast",
+  "date": "2026-12-16",
+  "year": 1497,
+  "title": "Portuguese ships sail beyond the last known African coast",
+  "dek": "Vasco da Gama’s fleet passed Bartolomeu Dias’s last pillar and reached the Great Fish River in waters new to Europe.",
+  "body": "Portuguese ships commanded by Vasco da Gama passed today the last stone pillar set up by Bartolomeu Dias on the African coast. The fleet is sailing along a shore that no European vessel is known to have reached before.\n\nAs the ships ran close to the land, the crews saw two men running along the beach in the opposite direction. The country looked green and well wooded. Herds of cattle could be seen from the sea, and the trees grew larger the farther the vessels advanced. That night the fleet lay to, already beyond the last discovery made by Dias, near the river called the Rio do Infante.\n\nDa Gama left Lisbon on 8 July with four ships and about 170 men. He commands the carrack São Gabriel. His brother Paulo da Gama commands the São Rafael. Nicolau Coelho captains the caravel Berrio, and a storeship under Gonçalo Nunes sails with them. After a long crossing of the open South Atlantic, longer than any European voyage out of sight of land until then, they sighted the African coast again in early November, rounded the Cape of Good Hope, and have worked east along the southern shore.\n\nKing Manuel of Portugal sent the expedition to find a sea route to the spice markets of India. Dias had rounded the Cape in 1488, but short supplies forced him to turn back at this river. Today’s passage takes the ships into waters that, for Europe, are still unknown. The current along this coast is strong and can set a ship many leagues back against its reckoning.\n\nThe river they have passed is the one now called the Great Fish, in South Africa’s Eastern Cape. On Christmas Day the same voyage would give the name Natal to coast farther north, a name that still marks KwaZulu-Natal. The sea route opened here linked Europe and Asia by ocean for the first time and drew the southern African shore into a wider world of trade. The pillar passed today was the last familiar European mark. Everything beyond it was new.",
+  "sources": [
+    {
+      "title": "Vasco da Gama - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Vasco_da_Gama"
+    },
+    {
+      "title": "December 16 - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/December_16"
+    },
+    {
+      "title": "A journal of the first voyage of Vasco da Gama, 1497-1499",
+      "url": "https://archive.org/stream/worksissuedbyha00unkngoog/worksissuedbyha00unkngoog_djvu.txt"
+    },
+    {
+      "title": "Great Fish River, Eastern Cape | South African History Online",
+      "url": "https://sahistory.org.za/place/great-fish-river-eastern-cape"
+    }
+  ],
+  "image": {
+    "alt": "Sailing ship along a wooded coast with a stone pillar on a headland.",
+    "model": "grok-imagine-image-2.0",
+    "aiGenerated": true,
+    "hero": {
+      "src": "/img/2026-12-16-portuguese-ships-sail-beyond-the-last-known-african-coast-1200.webp",
+      "width": 1200,
+      "height": 675
+    },
+    "thumb": {
+      "src": "/img/2026-12-16-portuguese-ships-sail-beyond-the-last-known-african-coast-480.webp",
+      "width": 480,
+      "height": 270
+    }
+  },
+  "publishedAt": "2026-12-15T23:56:38.316Z",
+  "model": "grok-4.7"
+}

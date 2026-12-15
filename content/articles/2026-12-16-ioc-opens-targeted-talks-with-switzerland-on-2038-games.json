@@ -1,0 +1,60 @@
+{
+  "id": "2026-12-16-ioc-opens-targeted-talks-with-switzerland-on-2038-games",
+  "slug": "2026-12-16-ioc-opens-targeted-talks-with-switzerland-on-2038-games",
+  "story": "The International Olympic Committee opened a targeted dialogue with Switzerland on hosting the 2038 Winter Olympics and Paralympics, moving the country’s sole candidacy closer to a possible host vote in 2027.",
+  "topic": "Sport",
+  "place": "Switzerland",
+  "title": "IOC opens targeted talks with Switzerland on 2038 Games",
+  "dek": "The IOC has invited Switzerland into targeted dialogue for the 2038 Winter Olympics and Paralympics, with a possible host vote in 2027.",
+  "tags": [
+    "switzerland",
+    "olympics",
+    "ioc",
+    "winter-games"
+  ],
+  "body": "The International Olympic Committee has taken Switzerland’s plan for the 2038 Winter Olympics and Paralympics into the last stage of talks before a possible host vote. At meetings in Lausanne on 14 and 15 December 2026, the IOC Executive Board invited the Switzerland 2038 association into a “targeted dialogue,” after a unanimous recommendation from its Future Host Commission. The step brings the country’s only candidacy closer to a decision. It does not award the Games.\n\nSwitzerland has held an exclusive “privileged dialogue” with the IOC since November 2023, and no other bidder is in the race. Under newer host rules, the IOC can work with one preferred project instead of running a long contest between cities. If the Executive Board decides early in 2027 that the remaining conditions are met, members could vote at their session in Punta Cana from 29 April to 1 May.\n\n## Guarantees still to come\n\nTargeted dialogue means deeper work. Switzerland must answer the IOC’s Future Host Questionnaire and supply guarantees for its governance and funding model, so the committee can judge whether the project can deliver the Games. Organisers say they will use the coming weeks to settle operational, financial and contractual points. The venue plan is still able to change.\n\nThe concept is a national Games, using existing or temporary sites across Switzerland’s regions rather than building a new Olympic city. Outlines have placed skating and an opening ceremony in Lausanne, alpine skiing in Crans-Montana and a closing ceremony in Bern, with other events in places such as Geneva, St Moritz and Lugano. Officials have noted that the map can still shift, including for newer disciplines such as freeride. An award would give Switzerland its third Winter Olympics, after St Moritz in 1928 and 1948, and its first Paralympic Winter Games. That Paralympic element is treated as central to the project.\n\n## Politics already in place\n\nThe timing follows a political decision at home. Parliament has approved a federal contribution of up to 200 million francs, without a national referendum and without any federal guarantee against a deficit. A private guarantee of the same amount is part of the plan. Total costs are estimated at about 2.2 billion francs, to be covered mainly by IOC payments, tickets, sponsorship and public contributions. Cantons and communes are expected to match the federal share at least. Local votes in host areas remain possible and could still change the plan.\n\nThe IOC has pointed to Switzerland’s winter-sport tradition, its venues and the support already offered by federal, cantonal and city authorities. Having the committee’s headquarters in Lausanne is a practical advantage, if not a deciding one. What is still uncertain is whether every guarantee can be finished in time for a members’ vote next spring. For now Switzerland stands alone in the final corridor. The Alps can be trusted to supply the snow. The forms have a tighter schedule.",
+  "sources": [
+    {
+      "title": "Switzerland 2038 franchit une nouvelle étape importante vers les Jeux d’hiver en Suisse",
+      "url": "https://www.baspo.admin.ch/fr/switzerland-2038-franchit-une-nouvelle-etape-importante-vers-les-jeux-dhiver-en-suisse"
+    },
+    {
+      "title": "La Suisse entre en dialogue ciblé pour accueillir les JO d'hiver 2038",
+      "url": "https://www.reuters.com/fr/sport/la-suisse-entre-en-dialogue-cibl-pour-accueillir-les-jo-dhiver-2038-2026-12-15/"
+    },
+    {
+      "title": "JO 2038: la Suisse engage un dialogue ciblé avec le CIO pour l'organisation",
+      "url": "https://www.20min.ch/fr/story/jeux-olympiques-jo-2038-le-cio-a-entame-un-dialogue-cible-avec-la-suisse-103686038"
+    },
+    {
+      "title": "Switzerland takes next step toward 2038 Winter Olympics, Paralympics",
+      "url": "https://www.nbcsports.com/olympics/news/switzerland-2038-winter-olympics"
+    },
+    {
+      "title": "Schweizer Olympiakandidatur geht in den gezielten Dialog",
+      "url": "https://www.srf.ch/sport/mehr-sport/switzerland-2038-schweizer-olympiakandidatur-geht-in-den-gezielten-dialog"
+    }
+  ],
+  "publishedAt": "2026-12-15T23:54:24.409Z",
+  "models": {
+    "find": "grok-4.7",
+    "write": "grok-4.7",
+    "draw": "grok-imagine-image-2.0",
+    "history": "grok-4.7"
+  },
+  "image": {
+    "alt": "Snowy alpine valley with five rings drawn in the snow.",
+    "model": "grok-imagine-image-2.0",
+    "aiGenerated": true,
+    "hero": {
+      "src": "/img/2026-12-16-ioc-opens-targeted-talks-with-switzerland-on-2038-games-1200.webp",
+      "width": 1200,
+      "height": 675
+    },
+    "thumb": {
+      "src": "/img/2026-12-16-ioc-opens-targeted-talks-with-switzerland-on-2038-games-480.webp",
+      "width": 480,
+      "height": 270
+    }
+  }
+}

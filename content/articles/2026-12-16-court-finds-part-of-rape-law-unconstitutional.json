@@ -1,0 +1,60 @@
+{
+  "id": "2026-12-16-court-finds-part-of-rape-law-unconstitutional",
+  "slug": "2026-12-16-court-finds-part-of-rape-law-unconstitutional",
+  "story": "South Africa’s Constitutional Court ruled that parts of the rape law are unconstitutional because an accused person cannot avoid conviction by claiming an unreasonable belief that the complainant had consented, and gave parliament two years to change the law.",
+  "topic": "Politics",
+  "place": "South Africa",
+  "title": "Court finds part of rape law unconstitutional",
+  "dek": "South Africa’s Constitutional Court found a rape-law gap on unreasonable belief in consent unconstitutional, but left the present rules in place for two years.",
+  "tags": [
+    "south-africa",
+    "constitutional-court",
+    "consent",
+    "sexual-violence"
+  ],
+  "body": "South Africa’s Constitutional Court ruled on Tuesday that part of the rape law is unconstitutional, and gave Parliament two years to repair it. An accused can still avoid a rape conviction by relying on a genuine but unreasonable belief that the complainant consented, because the court suspended its declaration of invalidity. Until the statute changes, that defence remains available.\n\nIn June 2018 Inge Holzträger went to a man’s home after an invitation to a party and found she was the only guest. She reported that he raped her and that she froze. A regional court found she had not consented, but acquitted him in February 2019, because prosecutors had not proved beyond reasonable doubt that he knew or foresaw the lack of consent.\n\nShe and the Embrace Project challenged the law. A Pretoria High Court struck down several provisions in September 2024. The Constitutional Court has now confirmed that finding only for rape and compelled rape.\n\nThe court stressed that mere submission or a lack of resistance is not consent. The remaining gap is about the accused’s mind. If the state cannot prove that the accused knew there was no consent, or foresaw that possibility and carried on, the accused must be acquitted, even if the belief was unreasonable.\n\nEight of the nine judges held that this denies some survivors redress solely because of that belief, and that Parliament has failed its duty to protect dignity, equality, bodily integrity and freedom from violence. Justice Leona Theron said: “The current law deprives a crucial avenue of protection and redress from one group of survivors based solely on the unreasonable belief of the perpetrators.”\n\n## Not yet closed\n\nThe judges did not repair the Act themselves. They found no obvious small change to read in, and said Parliament should decide how any new rule fits with the minimum sentences for rape. A High Court idea, that a mistaken belief would count only after objectively reasonable steps to check consent, was not adopted. Some reports that the loophole is already closed are running ahead of the law.\n\nThe order stops at rape and compelled rape. The court did not confirm wider findings on other sexual offences. It dismissed an appeal by the Centre for Applied Legal Studies, which wanted the crimes defined by coercion rather than by the absence of consent. Justice Jody Kollapen would have upheld that appeal.\n\nPolice recorded 9,908 rape cases from July to September 2026, down 2.4% on the year before. Where age and sex could be verified, 4,362 victims were children under 18. Gender-based violence and femicide was classified as a national disaster in November 2025.\n\nA new wording will not investigate cases by itself. It can close one route from a proved lack of consent to an acquittal.\n\nParliament has until December 2028. Campaigners have urged a draft well before then. The court has marked the defect. The replacement is still unwritten.",
+  "sources": [
+    {
+      "title": "South Africa's top court strikes down rape law in landmark ruling on consent",
+      "url": "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo"
+    },
+    {
+      "title": "South Africa's top court strikes down rape law loophole over consent",
+      "url": "https://www.reuters.com/world/africa/south-africas-top-court-strikes-down-rape-law-loophole-over-consent-2026-12-15/"
+    },
+    {
+      "title": "ConCourt declares rape law loophole unconstitutional",
+      "url": "https://groundup.org.za/article/concourt-declares-rape-law-loophole-unconstitutional/"
+    },
+    {
+      "title": "Constitutional Court orders Parliament to amend unconstitutional rape laws",
+      "url": "https://www.wits.ac.za/news/sources/cals-news/2026/constitutional-court-orders-parliament-to-amend-unconstitutional-rape-laws.html"
+    },
+    {
+      "title": "ConCourt closes loophole that shielded accused from rape charges",
+      "url": "https://www.timeslive.co.za/news/south-africa/2026-12-15-concourt-closes-loophole-that-shielded-accused-from-rape-charges/"
+    }
+  ],
+  "publishedAt": "2026-12-15T23:48:13.568Z",
+  "models": {
+    "find": "grok-4.7",
+    "write": "grok-4.7",
+    "draw": "grok-imagine-image-2.0",
+    "history": "grok-4.7"
+  },
+  "image": {
+    "alt": "Open law book, padlock and blank calendar on a table.",
+    "model": "grok-imagine-image-2.0",
+    "aiGenerated": true,
+    "hero": {
+      "src": "/img/2026-12-16-court-finds-part-of-rape-law-unconstitutional-1200.webp",
+      "width": 1200,
+      "height": 675
+    },
+    "thumb": {
+      "src": "/img/2026-12-16-court-finds-part-of-rape-law-unconstitutional-480.webp",
+      "width": 480,
+      "height": 270
+    }
+  }
+}

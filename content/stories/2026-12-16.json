@@ -1,0 +1,47 @@
+[
+  {
+    "story": "South Africa’s Constitutional Court ruled that parts of the rape law are unconstitutional because an accused person cannot avoid conviction by claiming an unreasonable belief that the complainant had consented, and gave parliament two years to change the law.",
+    "topic": "Politics",
+    "place": "South Africa",
+    "sources": [
+      "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo",
+      "https://www.reuters.com/world/africa/south-africas-top-court-strikes-down-rape-law-loophole-over-consent-2026-12-15/"
+    ]
+  },
+  {
+    "story": "South Africa’s national poet laureate and anti-apartheid writer Mongane Wally Serote died in hospital at the age of 82 after a short illness.",
+    "topic": "Culture",
+    "place": "South Africa",
+    "sources": [
+      "https://www.bbc.co.uk/news/articles/cq8j4z9w13myo",
+      "https://www.sanews.gov.za/south-africa/mckenzie-mourns-literary-icon-wally-serote"
+    ]
+  },
+  {
+    "story": "South Africa’s annual inflation rate rose to 5.4 percent in November, its highest level since February 2024, driven mainly by higher transport and fuel costs.",
+    "topic": "Business",
+    "place": "South Africa",
+    "sources": [
+      "https://www.reuters.com/world/africa/south-africas-consumer-inflation-accelerates-54-november-2026-12-15/",
+      "https://businesstech.co.za/news/lifestyle/888863/inflation-hits-its-highest-point-in-almost-three-years/"
+    ]
+  },
+  {
+    "story": "The International Olympic Committee opened a targeted dialogue with Switzerland on hosting the 2038 Winter Olympics and Paralympics, moving the country’s sole candidacy closer to a possible host vote in 2027.",
+    "topic": "Sport",
+    "place": "Switzerland",
+    "sources": [
+      "https://www.reuters.com/fr/sport/la-suisse-entre-en-dialogue-cibl-pour-accueillir-les-jo-dhiver-2038-2026-12-15/",
+      "https://www.20min.ch/fr/story/jeux-olympiques-jo-2038-le-cio-a-entame-un-dialogue-cible-avec-la-suisse-103686038"
+    ]
+  },
+  {
+    "story": "Switzerland’s parliament adopted the 2027 federal budget of about 94 billion francs after the Senate cleared the last differences with the lower house, avoiding an emergency budget.",
+    "topic": "Politics",
+    "place": "Switzerland",
+    "sources": [
+      "https://www.swissinfo.ch/eng/swiss-politics/the-national-assembly-approves-the-2027-budget/92542772",
+      "https://www.lematin.ch/story/berne-le-parlement-approuve-le-budget-2027-de-la-confederation-103685725"
+    ]
+  }
+]

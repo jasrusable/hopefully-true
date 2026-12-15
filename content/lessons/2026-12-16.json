@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-16-galileo-galilei",
+  "slug": "2026-12-16-galileo-galilei",
+  "date": "2026-12-16",
+  "name": "Galileo Galilei",
+  "born": "1564",
+  "died": "1642",
+  "quote": "I do not feel obliged to believe that the same God who has endowed us with senses, reason, and intellect has intended us to forgo their use and by some other means to give us knowledge which we can attain by them.",
+  "about": "Galileo Galilei was born in Pisa in 1564 and spent most of his life in the cities and countryside of Tuscany. He died in 1642 at his villa near Florence. Trained in mathematics, he turned his attention to the motions of falling bodies and to the sky. He improved the telescope and turned it upward, finding that the Moon had mountains and craters, that the Sun had spots, and that Jupiter was accompanied by four small bodies that circled it. These observations suggested that the old division between a perfect, unchanging heaven and a flawed Earth could not hold.\n\nIn 1615 he set down his thoughts in a long letter to Christina of Lorraine, Grand Duchess of Tuscany. Some at court worried that the new astronomy conflicted with passages in the Bible. Galileo answered that scripture and nature both come from the same source, but they are not meant to do the same work. Scripture, he said, teaches how a person should live and how to reach heaven. Nature, studied with care, shows how the physical world is arranged. The sentence we have is his way of refusing to lay down the tools already in hand.\n\nSenses, reason and intellect are ordinary human capacities. The senses register what is in front of them: a measurement, a position, a change over time. Reason draws out what follows from those registrations. Intellect holds the results up to further tests and to what others can also see. Galileo’s claim is that when these capacities can reach knowledge of physical things, there is no obligation to set them aside in favour of another route. He was not arguing that every religious text is mistaken, nor that faith should be discarded. He was arguing that a question open to looking and to demonstration ought to be settled by looking and by demonstration.\n\nThe pressure he felt is familiar in quieter forms. A new observation can be inconvenient. It can disturb a settled picture, or a comfortable authority, or a hope that some questions need not be examined. The easy move is to say that another kind of knowledge already covers the ground, so the work of checking can stop. The line declines that move. It treats the gift of senses, reason and intellect as something to be used, not parked, whenever the subject is one those gifts can actually reach.\n\nGalileo’s own practice followed the sentence. He built instruments, recorded what they showed, published the records, and answered objections with further observations and arguments. The cost was real: in later years his freedom to publish was limited, and he lived under restriction. The letter itself remains a measured document, an attempt to keep the reading of texts and the reading of the world from being set against each other. A person does not need to share his astronomy to feel the force of the line. Wherever a claim about nature can be tested by attention, measurement and reasoning that others can repeat, the sentence suggests that the test is not an optional extra. It is the use of what has already been given.",
+  "painting": "Painted in the measured, luminous style of early seventeenth-century Italy, the landscape shows the Tuscan countryside at late afternoon. Orderly fields step down toward a slow river, cypress trees mark the ridges, and the light picks out every terrace and olive grove without haze or drama. The sky is wide and pale. The picture does not preach. It simply places the visible world in front of the viewer, clear enough that looking itself becomes a form of attention, the kind the quote asks us not to set aside.",
+  "source": "https://en.wikiquote.org/wiki/Galileo_Galilei",
+  "image": {
+    "alt": "Early seventeenth-century Italian landscape of Tuscan fields, cypress trees and a river under a pale sky.",
+    "model": "grok-imagine-image-2.0",
+    "aiGenerated": true,
+    "hero": {
+      "src": "/img/2026-12-16-galileo-galilei-1200.webp",
+      "width": 1200,
+      "height": 675
+    },
+    "thumb": {
+      "src": "/img/2026-12-16-galileo-galilei-480.webp",
+      "width": 480,
+      "height": 270
+    }
+  },
+  "publishedAt": "2026-12-15T23:59:30.541Z",
+  "model": "grok-4.7"
+}

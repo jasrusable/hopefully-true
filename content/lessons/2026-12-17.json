@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-17-wangari-maathai",
+  "slug": "2026-12-17-wangari-maathai",
+  "date": "2026-12-17",
+  "name": "Wangari Maathai",
+  "born": "1940",
+  "died": "2011",
+  "quote": "The challenge is to restore the home of the tadpoles and give back to our children a world of beauty and wonder.",
+  "about": "Wangari Maathai closed her Nobel lecture in Oslo with a picture from childhood. As a child in the Kenyan highlands she fetched water from a stream next to the house and drank it straight from the flow. Among the arrowroot leaves she tried to pick up strands of frogs' eggs, believing they were beads, and they broke under her fingers. Later she saw thousands of tadpoles, black and energetic, moving through clear water over brown earth. That, she said, was the world she had inherited from her parents. More than fifty years later the stream had dried up. Women walked long distances for water that was not always clean, and children would never know what they had lost. The sentence she left them with does not ask for a feeling. It names a task.\n\nThe picture is small on purpose. She was not asking the hall to save something vast and vague. She was asking them to remember one place that had once been alive, and to treat its loss as something that could still be answered. A dried stream does not announce itself. The people who meet it first are often the ones who walk for water, look for firewood and put food on the table. In the same speech she said she had come to understand that when the environment is destroyed, plundered or mismanaged, we undermine our quality of life and that of future generations. The tadpoles stand for that chain: water, soil, food, and the ordinary chance to grow up knowing a living place.\n\nShe was born in 1940 in Ihithe, a village near Nyeri in Kenya's central highlands. She died in Nairobi in 2011. She grew up at a time when most Kenyan girls were not sent to school. She was, at her elder brother's urging, and later studied biology in the United States before returning to a newly independent Kenya. In 1971 she received a doctorate from the University of Nairobi, the first woman in either East or Central Africa to do so. She taught veterinary anatomy and later became chair of the department, the first woman in the region to hold that post.\n\nThe training stayed with her, but the work she is known for started from what rural women said they could no longer find: firewood, clean water, enough to eat, shelter, a little income. In 1977 she and others began the Green Belt Movement. Planting a tree was simple, and the result could be seen. By the time she spoke in Oslo she could say that together they had planted more than thirty million trees. The trees gave fuel, food and some earnings. Through the work, women gained a firmer place in the life of the household. She came to see that a damaged landscape and a difficult public life often arrived together. Scarce resources could lead to poverty and even conflict, and the state of a country's environment, she said, reflected the kind of government it had. She was plain about the cost. The work had often been done under hostile conditions. What she kept coming back to was quieter. People can learn to connect what they do with the condition of the place they live, and then do something that lasts longer than a speech.\n\nSomeone reading this in Switzerland, or someone who grew up in South Africa, does not need those highlands to recognise the shape of the thought. Streams change. A hillside that was wooded can be bare by the time a child of that place has children of her own. The loss is easy to file under progress, or under nobody's particular business. Maathai's line refuses both. It does not demand a sudden change of heart. It asks whether the home of something small and alive can be restored, and whether the children who come after will still be able to see it. That is a question a person can carry without raising her voice.",
+  "painting": "In the clear, observational watercolour manner common among painters of the Kenyan highlands in the middle of the twentieth century, a narrow stream runs through arrowroot and low trees. Slopes rise toward a blue mountain under a pale sky. The water is transparent enough to show the brown earth, and a few dark shapes move in it. Nothing is grand. The light is ordinary. The scene echoes the quote by holding the stream, the leaves and the moving shapes in view, and by not saying whether the water will remain.",
+  "source": "https://www.nobelprize.org/prizes/peace/2004/maathai/lecture/",
+  "image": {
+    "alt": "A quiet watercolour of a clear stream in the Kenyan highlands, with arrowroot, low trees and a blue mountain beyond.",
+    "model": "grok-imagine-image-2.0",
+    "aiGenerated": true,
+    "hero": {
+      "src": "/img/2026-12-17-wangari-maathai-1200.webp",
+      "width": 1200,
+      "height": 675
+    },
+    "thumb": {
+      "src": "/img/2026-12-17-wangari-maathai-480.webp",
+      "width": 480,
+      "height": 270
+    }
+  },
+  "publishedAt": "2026-12-17T03:51:27.160Z",
+  "model": "grok-4.7"
+}

@@ -1,0 +1,60 @@
+{
+  "id": "2026-12-17-psg-beat-sundowns-to-retain-the-intercontinental-cup",
+  "slug": "2026-12-17-psg-beat-sundowns-to-retain-the-intercontinental-cup",
+  "story": "Paris Saint-Germain beat South Africa’s Mamelodi Sundowns 2-0 in Qatar to retain the FIFA Intercontinental Cup.",
+  "topic": "Sport",
+  "place": "South Africa",
+  "title": "PSG beat Sundowns to retain the Intercontinental Cup",
+  "dek": "Paris Saint-Germain beat Mamelodi Sundowns 2-0 in Qatar and kept the FIFA Intercontinental Cup for a second year.",
+  "tags": [
+    "south-africa",
+    "psg",
+    "football",
+    "qatar"
+  ],
+  "body": "Paris Saint-Germain beat Mamelodi Sundowns 2-0 in Qatar on Wednesday and kept the FIFA Intercontinental Cup. Ferran Torres scored in the 44th minute. Substitute Quentin Ndjantou, 19, added a second in the 87th. The final was played at Ahmad bin Ali Stadium in Al Rayyan, before a crowd of about 39,000.\n\nPSG arrived as European champions and as holders. A year earlier they had beaten Brazil’s Flamengo on penalties after a 1-1 draw. They did not play like a side that has won the Champions League two years running. Sundowns, organised and sitting deep, made them wait.\n\n## Kept out, rarely threatening\n\nThe first half was quiet. Reports say neither side managed a shot until the 37th minute, and Sundowns lost Percy Tau to injury early. The opener was the first clear moment of quality. Senny Mayulu’s backheel released Nuno Mendes, whose low cross Torres turned in from close range.\n\nAfter the break PSG had more of the ball and nearly all the chances. João Neves shaved the post. Sundowns’ best look was a shot from distance by Thabang Matuludi, saved by Matvey Safonov. One set of figures gave PSG 21 shots to Sundowns’ two, with only one of those two on target. Ndjantou, on the pitch for a few minutes, then scored from a tight angle past Ronwen Williams.\n\nWilliams, captain of Sundowns and of South Africa, would not call it a failure. “We showed we can compete and belong at this level,” he said. “For me this is not a defeat; we can only learn and be inspired to keep playing at this level.” Sundowns were hard to break down. They were almost never dangerous. Shootouts are where Williams has lately looked the best player on the pitch. This final never reached one.\n\n## A run worth keeping\n\nThe loss ends a path that still counts. Sundowns, the CAF Champions League winners, beat Saudi Arabia’s Al Ahli 2-1 in Pretoria in September, then eliminated Brazilian champions Palmeiras on penalties in Doha on 12 December. Williams saved two kicks that night. No African club had reached this final since FIFA revived the competition in 2024. In the older annual club world finals, only TP Mazembe in 2010 and Raja Casablanca in 2013 had gone as far.\n\nThe format explains the mismatch without excusing it. European champions walk straight into the final. Everyone else plays through. The Intercontinental Cup is FIFA’s yearly meeting of continental champions, not the larger Club World Cup. Two shots is not a near miss. It is still the deepest run an African side has made in this competition, and a plain measure of the gap between a strong South African club and Luis Enrique’s PSG.\n\nReports put the winner’s prize at $5 million and the runners-up share at $4 million. For Sundowns, owned by Patrice Motsepe, that is serious money even in defeat. Sundowns go home with a payout, a story, and a clear sense of the distance still left.",
+  "sources": [
+    {
+      "title": "PSG beat Mamelodi Sundowns to retain Intercontinental Cup",
+      "url": "https://www.reuters.com/sports/soccer/psg-beat-mamelodi-sundowns-retain-intercontinental-cup-2026-12-16/"
+    },
+    {
+      "title": "PSG beat Mamelodi Sundowns to retain the FIFA Intercontinental Cup in Qatar",
+      "url": "https://www.aljazeera.com/sports/2026/12/16/psg-beat-mamelodi-sundowns-to-retain-the-fifa-intercontinental-cup-in-qatar"
+    },
+    {
+      "title": "PSG beat Mamelodi Sundowns 2-0 in Qatar to retain FIFA Intercontinental Cup title",
+      "url": "https://www.euronews.com/2026/12/16/psg-beat-mamelodi-sundowns-2-0-in-qatar-to-retain-fifa-intercontinental-cup-title"
+    },
+    {
+      "title": "PSG prove winning habit runs deep with another Intercontinental Cup triumph",
+      "url": "https://www.reuters.com/sports/soccer/psg-prove-winning-habit-runs-deep-with-another-intercontinental-cup-triumph-2026-12-16/"
+    },
+    {
+      "title": "Sundowns upset Palmeiras on penalties to set up PSG showdown",
+      "url": "https://www.fifa.com/en/tournaments/mens/intercontinentalcup/2026/articles/palmeiras-mamelodi-sundowns-match-report-highlights"
+    }
+  ],
+  "publishedAt": "2026-12-17T03:42:48.024Z",
+  "models": {
+    "find": "grok-4.7",
+    "write": "grok-4.7",
+    "draw": "grok-imagine-image-2.0",
+    "history": "grok-4.7"
+  },
+  "image": {
+    "alt": "A trophy between two scarves in an empty stadium.",
+    "model": "grok-imagine-image-2.0",
+    "aiGenerated": true,
+    "hero": {
+      "src": "/img/2026-12-17-psg-beat-sundowns-to-retain-the-intercontinental-cup-1200.webp",
+      "width": 1200,
+      "height": 675
+    },
+    "thumb": {
+      "src": "/img/2026-12-17-psg-beat-sundowns-to-retain-the-intercontinental-cup-480.webp",
+      "width": 480,
+      "height": 270
+    }
+  }
+}

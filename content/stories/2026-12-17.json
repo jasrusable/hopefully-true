@@ -1,0 +1,47 @@
+[
+  {
+    "story": "Paris Saint-Germain beat South Africa’s Mamelodi Sundowns 2-0 in Qatar to retain the FIFA Intercontinental Cup.",
+    "topic": "Sport",
+    "place": "South Africa",
+    "sources": [
+      "https://www.reuters.com/sports/soccer/psg-beat-mamelodi-sundowns-retain-intercontinental-cup-2026-12-16/",
+      "https://www.aljazeera.com/sports/2026/12/16/psg-beat-mamelodi-sundowns-to-retain-the-fifa-intercontinental-cup-in-qatar"
+    ]
+  },
+  {
+    "story": "Kruger National Park said it is ready for more than 206,000 festive-season visitors after 46 repaired rooms were handed over at Letaba Rest Camp.",
+    "topic": "Environment",
+    "place": "South Africa",
+    "sources": [
+      "https://www.sabcnews.com/sabcnews/kruger-national-park-all-set-for-festive-season-rush/",
+      "https://www.thesouthafrican.com/news/kruger-national-park-expecting-200-000-festive-season-visitors/"
+    ]
+  },
+  {
+    "story": "Deputy President Paul Mashatile told a Reconciliation Day gathering in the Eastern Cape that reconciliation remains incomplete while poverty, unemployment and inequality continue.",
+    "topic": "Politics",
+    "place": "South Africa",
+    "sources": [
+      "https://www.sanews.gov.za/south-africa/mashatile-says-economic-justice-key-meaningful-reconciliation",
+      "https://www.ewn.co.za/2026/12/16/mashatile-calls-for-unity-as-sa-marks-reconciliation-day"
+    ]
+  },
+  {
+    "story": "Health authorities in Basel asked possible contacts to come forward after three measles cases, including a person who had visited several hospitals.",
+    "topic": "Health",
+    "place": "Switzerland",
+    "sources": [
+      "https://www.srf.ch/news/schweiz/hochansteckende-krankheit-masern-alarm-in-basel-spitalbesucher-gesucht",
+      "https://www.bs.ch/medienmitteilungen/gd/2026-drei-masernfaelle-der-region-basel"
+    ]
+  },
+  {
+    "story": "Switzerland’s largest power company, Axpo, said a cyberattack had not affected its plants or the electricity supply.",
+    "topic": "Technology",
+    "place": "Switzerland",
+    "sources": [
+      "https://www.srf.ch/news/schweiz/massnahmen-eingeleitet-axpo-von-cyberangriff-betroffen-stromversorgung-laeuft-normal",
+      "https://www.swissinfo.ch/ger/axpo-von-cyberangriff-betroffen-stromversorgung-l%c3%a4uft-normal/92554794"
+    ]
+  }
+]

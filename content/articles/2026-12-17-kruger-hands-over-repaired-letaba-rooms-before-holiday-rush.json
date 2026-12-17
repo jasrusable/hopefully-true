@@ -1,0 +1,60 @@
+{
+  "id": "2026-12-17-kruger-hands-over-repaired-letaba-rooms-before-holiday-rush",
+  "slug": "2026-12-17-kruger-hands-over-repaired-letaba-rooms-before-holiday-rush",
+  "story": "Kruger National Park said it is ready for more than 206,000 festive-season visitors after 46 repaired rooms were handed over at Letaba Rest Camp.",
+  "topic": "Environment",
+  "place": "South Africa",
+  "title": "Kruger hands over repaired Letaba rooms before holiday rush",
+  "dek": "Officials handed over 46 repaired rooms at Letaba Rest Camp as Kruger National Park said it is ready for more than 206,000 festive-season visitors.",
+  "tags": [
+    "kruger-national-park",
+    "letaba",
+    "tourism",
+    "sanparks"
+  ],
+  "body": "Kruger National Park expects more than 206,000 visitors over the festive season and says the park is ready for them. On 16 December, 46 repaired accommodation units at Letaba Rest Camp were handed over and placed on the booking system. The handover followed an oversight visit by Forestry, Fisheries and the Environment Minister David Maynier, who was in the park from 14 to 16 December, including stops at Letaba and Olifants.\n\nThe visit was about more than a photo opportunity. Heavy rain in January 2026 closed camps, washed out roads and bridges, and damaged tourism buildings and staff housing. Letaba, on the bank of the Letaba River, was among the worst affected. Early estimates put the park-wide repair cost in the hundreds of millions of rands. A later government account estimated the cost at R950 million. No lives were lost.\n\n## Rooms open, meals not yet\n\nSpending at Letaba has reached R97 million. A first phase has been open since September. It includes a new electric perimeter fence, 27 accommodation units, 10 family units, 10 safari tents, a guest house, reception, laundry, five staff houses, and work on the camping sites and day-visitor area. The swimming pool is repaired and open, which may be welcome when the December heat settles in and the restaurant is not.\n\nThat restaurant is the obvious unfinished piece. Construction is still under way, and the operator expects to start serving only in January 2027. Guests at Letaba over Christmas and New Year should plan to cook or use the shop. Officials had earlier hoped the remaining work, including the restaurant, would be done by the end of November. That date has moved.\n\nThe 46 units handed over this week are the latest to return. September statements described 25 units already restored, with many more still to follow, so the exact number of open rooms is difficult to add up from public comments alone. A substantial share of the camp is, however, bookable again for the peak weeks.\n\n## Why it matters\n\nFestive season is when large numbers of South African families, and visitors from abroad, try to get into the park. The income helps pay for conservation and for the people who keep camps and roads working. After a year when much of the north was shut, returning rooms to use also cuts the economic damage from the floods.\n\nMaynier said SANParks wants to do more than patch what the water took. The goal is stronger facilities and a better experience for guests. “The Kruger National Park is a valuable environmental asset, and we must ensure that it is maintained and revitalised,” he said. The wider programme covers damage from both floods and fires, and is meant to leave the park better able to handle the next hard season.\n\nWhether the promise holds will be clear in the coming weeks, when the new rooms fill up and visitors discover what is finished and what is not.",
+  "sources": [
+    {
+      "title": "Kruger National Park expecting 200 000+ festive season visitors",
+      "url": "https://www.thesouthafrican.com/news/kruger-national-park-expecting-200-000-festive-season-visitors/"
+    },
+    {
+      "title": "KNP announces festive season readiness after devastating floods",
+      "url": "https://www.citizen.co.za/lowvelder/news-headlines/local-news/2026/12/16/knp-announces-festive-season-readiness-after-devastating-floods/"
+    },
+    {
+      "title": "Restored Letaba Bridge and tourism units open as National Parks Week begins",
+      "url": "https://www.sanews.gov.za/south-africa/restored-letaba-bridge-and-tourism-units-open-national-parks-week-begins"
+    },
+    {
+      "title": "Saving lives: rising above Letaba floodwaters",
+      "url": "https://www.sanews.gov.za/features-south-africa/saving-lives-rising-above-letaba-floodwaters"
+    },
+    {
+      "title": "Kruger National Park all set for festive season rush",
+      "url": "https://www.sabcnews.com/sabcnews/kruger-national-park-all-set-for-festive-season-rush/"
+    }
+  ],
+  "publishedAt": "2026-12-17T03:45:30.032Z",
+  "models": {
+    "find": "grok-4.7",
+    "write": "grok-4.7",
+    "draw": "grok-imagine-image-2.0",
+    "history": "grok-4.7"
+  },
+  "image": {
+    "alt": "Thatched roofs and a pool beside a river.",
+    "model": "grok-imagine-image-2.0",
+    "aiGenerated": true,
+    "hero": {
+      "src": "/img/2026-12-17-kruger-hands-over-repaired-letaba-rooms-before-holiday-rush-1200.webp",
+      "width": 1200,
+      "height": 675
+    },
+    "thumb": {
+      "src": "/img/2026-12-17-kruger-hands-over-repaired-letaba-rooms-before-holiday-rush-480.webp",
+      "width": 480,
+      "height": 270
+    }
+  }
+}

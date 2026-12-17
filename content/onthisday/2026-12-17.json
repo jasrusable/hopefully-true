@@ -1,0 +1,44 @@
+{
+  "id": "2026-12-17-strange-star-with-a-tail-seen-over-table-bay",
+  "slug": "2026-12-17-strange-star-with-a-tail-seen-over-table-bay",
+  "date": "2026-12-17",
+  "year": 1652,
+  "title": "Strange star with a tail seen over Table Bay",
+  "dek": "Commander Jan van Riebeeck recorded a bright star with a tail high in the evening sky at the new Dutch post in Table Bay.",
+  "body": "On a clear evening beside Table Bay, the small Dutch settlement looked up at a strange star with a tail. Between nine and ten o’clock it stood east by south-east, south of the head of the constellation the men called the Giant—Orion—and about eighty degrees above the horizon. The tail stretched northwards, pointing toward the Giant’s knees, while the head of the star lay some ten degrees further south.\n\nCommander Jan van Riebeeck wrote the sighting into the official journal. The post had been founded only eight months earlier, in April, as a refreshment station for ships of the Dutch East India Company sailing between the Netherlands and the East Indies. The company men left no record of turning a telescope on the object. They watched it with their eyes and noted its place among the stars.\n\nThe tailed star moved from night to night. Van Riebeeck returned to the journal on the eighteenth, the twentieth, the twenty-first and the twenty-fourth. By the twentieth it stood in the north-east, lower in the sky and north of Orion’s belt. On the twenty-fourth it had travelled toward the north-north-west, about fifty degrees above the horizon, and its tail was dimmer. One entry closes with the remark that its signification is known to the Lord.\n\nWhat they recorded was a comet, later designated C/1652 Y1. Written notes of the southern sky were still rare, and this Cape journal is the earliest comet entered in the history of the settlement that became Cape Town. Later astronomers drew on southern observations, including those from the Cape, when they worked out the comet’s path. The object itself has not returned in the centuries since.\n\nIt still matters because a plain note made under an African sky is the first link in South Africa’s long record of watching the heavens. From that early fort the country grew into one of the best places on Earth for studying stars that never rise over Europe. The comet passed once. The habit of looking up remained.",
+  "sources": [
+    {
+      "title": "The Early Days of Scientific Astronomy in South Africa",
+      "url": "https://assa.saao.ac.za/astronomy-in-south-africa/the-early-days/"
+    },
+    {
+      "title": "Comets in old Cape Records",
+      "url": "https://assa.saao.ac.za/wp-content/uploads/sites/23/2015/01/Comets-in-old-Cape-Records.pdf"
+    },
+    {
+      "title": "C/1652 Y1",
+      "url": "https://en.wikipedia.org/wiki/C/1652_Y1"
+    },
+    {
+      "title": "Jan van Riebeeck",
+      "url": "https://en.wikipedia.org/wiki/Jan_van_Riebeeck"
+    }
+  ],
+  "image": {
+    "alt": "Comet in the night sky above a coastal fort",
+    "model": "grok-imagine-image-2.0",
+    "aiGenerated": true,
+    "hero": {
+      "src": "/img/2026-12-17-strange-star-with-a-tail-seen-over-table-bay-1200.webp",
+      "width": 1200,
+      "height": 675
+    },
+    "thumb": {
+      "src": "/img/2026-12-17-strange-star-with-a-tail-seen-over-table-bay-480.webp",
+      "width": 480,
+      "height": 270
+    }
+  },
+  "publishedAt": "2026-12-17T03:47:40.291Z",
+  "model": "grok-4.7"
+}

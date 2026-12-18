@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-18-avicenna",
+  "slug": "2026-12-18-avicenna",
+  "date": "2026-12-18",
+  "name": "Avicenna",
+  "born": "c. 980",
+  "died": "1037",
+  "quote": "The knowledge of anything, since all things have causes, is not acquired or complete unless it is known by its causes.",
+  "about": "These words appear in a short account of medicine that Avicenna set down around 1020. The English wording used here comes from a 1917 collection of texts from the East.\n\nKnowledge, he writes, is not complete until the causes are known. A fact on its own is only a beginning. In medicine the causes of health and sickness are sometimes obvious and sometimes hidden, so the physician must also learn to read symptoms. He notes that the sciences already hold that nothing is fully known except through its causes and beginnings, and he lists the four familiar kinds: material, efficient, formal and final. The material causes are the parts of the body and the humours; the efficient causes include air, food, place, age and habit; the formal causes are the constitutions that result; the final causes are the actions the body is meant to perform. The aim is practical: to keep health or to restore it.\n\nAvicenna, whose name in full was Abu Ali al-Husayn ibn Abd Allah ibn Sina, was born about 980 near Bukhara, in a Persian-speaking family under Samanid rule.\n\nHe mastered the books available to him while young and was treating the sick before the age of twenty. Changes of dynasty and court sent him from city to city across Central Asia and Iran. He served as physician and sometimes as adviser, and he wrote through the nights. His Canon of Medicine gathered and ordered the medical learning of his time and remained in use for centuries in both East and West. His philosophical writings, above all The Book of Healing, tried to give a connected account of logic, nature and first principles. He died in Hamadan in 1037.\n\nThe sentence is quiet rather than grand. It simply refuses to treat the surface as enough. Once the causes are in view, the thing itself—an illness, a custom, a motion in the sky—stands in a clearer light. That demand for causes travelled with his books and still marks the difference between collecting observations and understanding them.",
+  "painting": "A painting in the manner of eleventh-century art from Khorasan shows a wide, flat landscape under a high pale sky. Stylized mountains rise in bands of ochre and blue, a narrow river winds through fields dotted with geometric trees and small animals, all held within a decorative border of interlocking patterns. The scene is orderly yet full of distinct parts—earth, water, growth, distance—each waiting to be traced back to what sustains it, much as the writer asked that knowledge follow its causes.",
+  "source": "https://sourcebooks.fordham.edu/source/1020avicenna-medicine.asp",
+  "image": {
+    "alt": "Stylized eleventh-century Khorasan landscape with mountains, river and patterned fields.",
+    "model": "grok-imagine-image-2.0",
+    "aiGenerated": true,
+    "hero": {
+      "src": "/img/2026-12-18-avicenna-1200.webp",
+      "width": 1200,
+      "height": 675
+    },
+    "thumb": {
+      "src": "/img/2026-12-18-avicenna-480.webp",
+      "width": 480,
+      "height": 270
+    }
+  },
+  "publishedAt": "2026-12-18T03:50:57.526Z",
+  "model": "grok-4.7"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "2026-12-18-tchaikovsky-s-new-ballet-opens-to-mixed-reviews",
+  "slug": "2026-12-18-tchaikovsky-s-new-ballet-opens-to-mixed-reviews",
+  "date": "2026-12-18",
+  "year": 1892,
+  "title": "Tchaikovsky’s new ballet opens to mixed reviews",
+  "dek": "Pyotr Tchaikovsky’s ballet The Nutcracker premiered tonight at Saint Petersburg’s Mariinsky Theatre to a mixed reception from critics.",
+  "body": "The Imperial Mariinsky Theatre in Saint Petersburg opened its doors tonight to the first performance of Pyotr Ilyich Tchaikovsky’s ballet The Nutcracker. It shared the programme with the composer’s new opera Iolanta.\n\nThe story follows a girl on Christmas Eve. Her godfather, a toymaker, brings a nutcracker doll. After the doll is broken and mended, the household falls into a dream of mice, soldiers, snow and a kingdom of sweets. The tale comes from E. T. A. Hoffmann, simplified through Alexandre Dumas. Ivan Vsevolozhsky, director of the Imperial Theatres, commissioned the double bill. Marius Petipa set out the dances in detail, but illness forced him to hand much of the staging to his assistant, Lev Ivanov.\n\nStudents of the Imperial Ballet School danced the children’s parts. Stanislava Belinskaya appeared as the young heroine, and Antonietta Dell’Era as the Sugar Plum Fairy. Pavel Gerdt partnered her. Riccardo Drigo conducted.\n\nThe response was uneven. Some in the audience applauded the dancers, yet critics found the plot lopsided and the battle scene hard to follow. Several objected to the prominent place given to children and to the long wait before the leading ballerina danced. The music drew kinder words. Reviewers described the score as beautiful, original and full of invention, even where a number or two left them cold. Tchaikovsky had already let the public hear a suite drawn from the ballet, notable for the silvery sound of the celesta in the Sugar Plum Fairy’s variation.\n\nWhether the work will hold the stage remains to be seen. The papers have not been kind, and the composer has felt their sting before.\n\nThe ballet that met a cool welcome that December evening later travelled far beyond Saint Petersburg. Its music and its Christmas story are now performed every year by companies large and small, a shared piece of winter theatre that still draws families into the dark of the auditorium.",
+  "sources": [
+    {
+      "title": "The Nutcracker - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/The_Nutcracker"
+    },
+    {
+      "title": "When ‘The Nutcracker’ Ballet Was Considered a Flop | HISTORY",
+      "url": "https://www.history.com/articles/nutcracker-ballet-origins-tchaikovsky-christmas"
+    }
+  ],
+  "image": {
+    "alt": "Nutcracker, Christmas tree and ballet slippers on an empty stage.",
+    "model": "grok-imagine-image-2.0",
+    "aiGenerated": true,
+    "hero": {
+      "src": "/img/2026-12-18-tchaikovsky-s-new-ballet-opens-to-mixed-reviews-1200.webp",
+      "width": 1200,
+      "height": 675
+    },
+    "thumb": {
+      "src": "/img/2026-12-18-tchaikovsky-s-new-ballet-opens-to-mixed-reviews-480.webp",
+      "width": 480,
+      "height": 270
+    }
+  },
+  "publishedAt": "2026-12-18T03:49:12.958Z",
+  "model": "grok-4.7"
+}

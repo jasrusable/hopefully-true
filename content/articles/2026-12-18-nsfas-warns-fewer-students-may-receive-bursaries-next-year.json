@@ -1,0 +1,60 @@
+{
+  "id": "2026-12-18-nsfas-warns-fewer-students-may-receive-bursaries-next-year",
+  "slug": "2026-12-18-nsfas-warns-fewer-students-may-receive-bursaries-next-year",
+  "story": "South Africa's student financial aid scheme warned that a R12.2 billion shortfall could mean about 100,000 fewer university students receive bursaries in 2027.",
+  "topic": "Politics",
+  "place": "South Africa",
+  "title": "NSFAS warns fewer students may receive bursaries next year",
+  "dek": "South Africa’s student aid scheme says its 2027 budget cannot cover every eligible student, and its own estimates point to roughly 90,000 fewer funded places than this year.",
+  "tags": [
+    "south-africa",
+    "nsfas",
+    "higher-education",
+    "student-funding"
+  ],
+  "body": "South Africa's student aid scheme has warned that it cannot fund every qualifying student in 2027. NSFAS pays tuition and living costs for households earning up to R350,000 a year. In 2026 it supported more than 800,000 students and paid out more than R50 billion by late November.\n\nInterim board chair Richardt Ramashia said fewer university students could get bursaries next year unless more money is found. Interim chief executive Laurence Aadnesgaard told News24 the fall might be about 100,000. He also said current funds could support a bit more than 710,000 students, against more than 800,000 this year. That is nearer 90,000. The round figure is an estimate, not a decision.\n\nAfter reconciliation, the 2026 shortfall stands at about R12.2 billion, down from R15 billion. NSFAS also owed universities about R9.55 billion in tuition on 25 November. The board says it is owed because the money is not there, not because of corruption inside the scheme. A figure of R20.1 billion given to Parliament has not been reconciled in public.\n\n## Why the money ran out\n\nFor years NSFAS funded every eligible student and hoped to close the gap later. Aadnesgaard said the scheme had postponed the reckoning year after year. In 2026 it stopped. Short of cash, it paid students and landlords before universities. A budget is not a wish list.\n\nPrivate housing has outpaced the bursary. Its share of NSFAS students rose from 44 percent in 2023 to 53 percent in 2025, and at 25 universities 94 percent of funded students get a housing allowance. The board wants most students within 25 kilometres of campus to get travel money instead, if the minister agrees.\n\nThe 2027 planning allocation is R52.55 billion: R42.65 billion for universities and R9.90 billion for technical colleges. It is a budget line, not cash in the bank, and it does not clear last year's bills. Manamela expects the NSFAS budget to rise by about R1.6 billion, not enough to match demand. The state already funds about 65 percent of undergraduate students.\n\nContinuing students who still qualify come first. New applicants are ranked from the poorest households upward. About 800,000 of 1.4 million new applications are estimated to meet the income test, but only about 155,000 new places can be funded: roughly 74,000 at universities and 81,000 at colleges. Not every eligible applicant will also be admitted. Universities plan 231,877 first-year places. A place is not a bursary.\n\nThe South African Union of Students expects protests early next year. Ramashia said the board was exceptionally afraid of people being excluded. News24 reported that universities have rejected a proposed cap on first-year bursaries, though little detail is public yet.\n\nAppeals must be filed within 15 days of a rejection, without waiting for matric results. Continuing university students should hear from 24 December, and new applicants by 10 January. Treasury talks continue. Cabinet will see reform proposals, not finished decisions. Until extra money arrives with a date attached, NSFAS will promise only what it can pay.",
+  "sources": [
+    {
+      "title": "NSFAS on student funding for 2027 academic year",
+      "url": "https://www.gov.za/news/media-statements/nsfas-student-funding-2027-academic-year-17-dec-2026"
+    },
+    {
+      "title": "NSFAS warns against unfunded student funding commitments",
+      "url": "https://www.sanews.gov.za/south-africa/nsfas-warns-against-unfunded-student-funding-commitments"
+    },
+    {
+      "title": "NSFAS cannot fund every eligible student in 2027 as funding crisis deepens",
+      "url": "https://www.dailymaverick.co.za/article/2026-12-17-nsfas-cannot-fund-every-eligible-student-in-2027-as-funding-crisis-deepens/"
+    },
+    {
+      "title": "Post-school sector is ready for 2027 but under pressure on funding",
+      "url": "https://www.politicsweb.co.za/news/post-school-sector-is-ready-for-2027-but-under-pressure-on-funding-buti-manamela"
+    },
+    {
+      "title": "100 000 fewer students to receive NSFAS funding next year",
+      "url": "https://www.news24.com/southafrica/education/100-000-fewer-students-to-receive-nsfas-funding-next-year-20261217/"
+    }
+  ],
+  "publishedAt": "2026-12-18T03:47:41.920Z",
+  "models": {
+    "find": "grok-4.7",
+    "write": "grok-4.7",
+    "draw": "grok-imagine-image-2.0",
+    "history": "grok-4.7"
+  },
+  "image": {
+    "alt": "Empty lecture hall with a thin ledger and a stack of forms.",
+    "model": "grok-imagine-image-2.0",
+    "aiGenerated": true,
+    "hero": {
+      "src": "/img/2026-12-18-nsfas-warns-fewer-students-may-receive-bursaries-next-year-1200.webp",
+      "width": 1200,
+      "height": 675
+    },
+    "thumb": {
+      "src": "/img/2026-12-18-nsfas-warns-fewer-students-may-receive-bursaries-next-year-480.webp",
+      "width": 480,
+      "height": 270
+    }
+  }
+}

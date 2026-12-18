@@ -1,0 +1,46 @@
+[
+  {
+    "story": "South Africa's energy regulator approved an average 8.83 percent electricity tariff increase for Eskom customers from April 2027, despite more than 18,000 public objections.",
+    "topic": "Business",
+    "place": "South Africa",
+    "sources": [
+      "https://www.citizen.co.za/news/just-in-nersa-approves-8-83-eskom-tariff-hike-despite-objections/",
+      "https://mybroadband.co.za/news/energy/683744-here-are-south-africas-official-electricity-price-increases-coming-in-2027.html"
+    ]
+  },
+  {
+    "story": "South Africa's student financial aid scheme warned that a R12.2 billion shortfall could mean about 100,000 fewer university students receive bursaries in 2027.",
+    "topic": "Politics",
+    "place": "South Africa",
+    "sources": [
+      "https://www.news24.com/southafrica/education/100-000-fewer-students-to-receive-nsfas-funding-next-year-20261217/",
+      "https://www.sanews.gov.za/south-africa/nsfas-warns-against-unfunded-student-funding-commitments"
+    ]
+  },
+  {
+    "story": "Statistics South Africa reported that more than 100,000 births were to mothers aged 19 or younger, including 1,789 to girls aged 10 to 14.",
+    "topic": "Health",
+    "place": "South Africa",
+    "sources": [
+      "https://www.citizen.co.za/news/more-than-100-000-south-african-births-were-to-mothers-aged-19-and-younger/"
+    ]
+  },
+  {
+    "story": "Switzerland's lower house of parliament voted that a referendum on new agreements with the European Union should require only a majority of voters, not also a majority of the cantons.",
+    "topic": "Politics",
+    "place": "Switzerland",
+    "sources": [
+      "https://www.reuters.com/world/swiss-lower-house-backs-easier-path-eu-accord-ratification-2026-12-17/",
+      "https://www.nau.ch/politik/bundeshaus/nationalrat-will-kein-standemehr-fur-eu-vertrage-67216171"
+    ]
+  },
+  {
+    "story": "The Swiss government and food industry agreed voluntary targets to raise hardy potato varieties to 30 percent of fields by 2030 and to promote more plant-based proteins.",
+    "topic": "Environment",
+    "place": "Switzerland",
+    "sources": [
+      "https://www.swissinfo.ch/eng/agribusiness/agriculture-and-food-industries-agree-on-sustainability-targets/92557573",
+      "https://www.nau.ch/politik/bundeshaus/land-und-ernahrungswirtschaft-vereinbaren-nachhaltigkeitsziele-67216109"
+    ]
+  }
+]
